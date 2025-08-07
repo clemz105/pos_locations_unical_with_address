@@ -1,0 +1,1146 @@
+id,name,address,lat,lng
+1,POS Location 1,"20693 Martin Walks Suite 704, University of Calabar, Calabar",4.968107,8.325248
+2,POS Location 2,"91094 Maria Turnpike, University of Calabar, Calabar",4.944863,8.335211
+3,POS Location 3,"798 Harvey Freeway Suite 946, University of Calabar, Calabar",4.962894,8.342107
+4,POS Location 4,"603 Wolfe Turnpike, University of Calabar, Calabar",4.957851,8.340441
+5,POS Location 5,"59546 Shelton Lodge Apt. 203, University of Calabar, Calabar",4.951645,8.349955
+6,POS Location 6,"849 John Locks, University of Calabar, Calabar",4.951117,8.347179
+7,POS Location 7,"62407 Blankenship Mill, University of Calabar, Calabar",4.967993,8.341263
+8,POS Location 8,"80192 Rodgers Fields, University of Calabar, Calabar",4.968885,8.334186
+9,POS Location 9,"6279 Crystal Corners Suite 749, University of Calabar, Calabar",4.964278,8.3336
+10,POS Location 10,"207 Hall Avenue, University of Calabar, Calabar",4.972872,8.333274
+11,POS Location 11,"723 Maria Streets Apt. 089, University of Calabar, Calabar",4.972579,8.348734
+12,POS Location 12,"313 Wallace Run Apt. 759, University of Calabar, Calabar",4.94689,8.336734
+13,POS Location 13,"78820 Howard Overpass Suite 301, University of Calabar, Calabar",4.958497,8.334264
+14,POS Location 14,"0261 Mike Trail, University of Calabar, Calabar",4.96112,8.347948
+15,POS Location 15,"48427 Brady Mills, University of Calabar, Calabar",4.969917,8.353552
+16,POS Location 16,"894 Cynthia Village, University of Calabar, Calabar",4.966143,8.350818
+17,POS Location 17,"3545 Hobbs Rapids Apt. 380, University of Calabar, Calabar",4.969892,8.326129
+18,POS Location 18,"3682 Lyons Circles, University of Calabar, Calabar",4.966221,8.346502
+19,POS Location 19,"349 Vasquez Coves, University of Calabar, Calabar",4.969694,8.352753
+20,POS Location 20,"55026 Bonilla Heights, University of Calabar, Calabar",4.947157,8.348925
+21,POS Location 21,"1310 Rogers Knolls Suite 281, University of Calabar, Calabar",4.958914,8.340146
+22,POS Location 22,"50062 Charles Keys, University of Calabar, Calabar",4.95668,8.343974
+23,POS Location 23,"8328 Alyssa Parkways Apt. 532, University of Calabar, Calabar",4.962314,8.329089
+24,POS Location 24,"01054 Kevin Walks Suite 801, University of Calabar, Calabar",4.945936,8.343479
+25,POS Location 25,"47276 Kim Vista, University of Calabar, Calabar",4.949525,8.347168
+26,POS Location 26,"066 Ward Square Apt. 694, University of Calabar, Calabar",4.954163,8.328147
+27,POS Location 27,"5054 Booth Terrace, University of Calabar, Calabar",4.948628,8.352003
+28,POS Location 28,"83897 Lawrence Forks, University of Calabar, Calabar",4.958723,8.345378
+29,POS Location 29,"527 Smith Manor Apt. 185, University of Calabar, Calabar",4.945097,8.328583
+30,POS Location 30,"259 Erin Keys Apt. 239, University of Calabar, Calabar",4.948505,8.325189
+31,POS Location 31,"4596 Bradley Loaf, University of Calabar, Calabar",4.968713,8.347094
+32,POS Location 32,"7700 Kimberly Flats, University of Calabar, Calabar",4.967673,8.340368
+33,POS Location 33,"69306 Rose Camp Apt. 079, University of Calabar, Calabar",4.956291,8.352775
+34,POS Location 34,"810 Coleman Loaf, University of Calabar, Calabar",4.961861,8.340547
+35,POS Location 35,"984 Sarah Mountain Apt. 516, University of Calabar, Calabar",4.95816,8.331119
+36,POS Location 36,"95620 Wu Trace, University of Calabar, Calabar",4.953073,8.345056
+37,POS Location 37,"22545 Gaines Mountains Apt. 323, University of Calabar, Calabar",4.954316,8.326957
+38,POS Location 38,"47392 Hughes Mount, University of Calabar, Calabar",4.967891,8.333185
+39,POS Location 39,"66962 Cross Junctions Suite 358, University of Calabar, Calabar",4.956245,8.341393
+40,POS Location 40,"1777 Michael Meadows Apt. 042, University of Calabar, Calabar",4.944812,8.354713
+41,POS Location 41,"73002 Holmes Crest, University of Calabar, Calabar",4.961964,8.339416
+42,POS Location 42,"719 Jackson Valleys, University of Calabar, Calabar",4.946512,8.347528
+43,POS Location 43,"821 Larry Coves Suite 038, University of Calabar, Calabar",4.947195,8.333465
+44,POS Location 44,"148 Jillian Road Apt. 829, University of Calabar, Calabar",4.955097,8.345162
+45,POS Location 45,"94115 Debra Junctions Suite 527, University of Calabar, Calabar",4.945883,8.336246
+46,POS Location 46,"12595 Anna Summit, University of Calabar, Calabar",4.96607,8.343978
+47,POS Location 47,"433 Nelson Fields Suite 969, University of Calabar, Calabar",4.960504,8.335925
+48,POS Location 48,"6175 Joseph Trafficway Apt. 827, University of Calabar, Calabar",4.948337,8.344213
+49,POS Location 49,"5859 Jacob Mews, University of Calabar, Calabar",4.971861,8.344779
+50,POS Location 50,"879 Joshua Ridges, University of Calabar, Calabar",4.94423,8.326316
+51,POS Location 51,"15227 Curtis Wells Suite 757, University of Calabar, Calabar",4.963401,8.326975
+52,POS Location 52,"580 Timothy Trail Suite 890, University of Calabar, Calabar",4.965986,8.330712
+53,POS Location 53,"8544 Gibson Ridge Apt. 378, University of Calabar, Calabar",4.950217,8.336308
+54,POS Location 54,"64442 Amanda Meadow, University of Calabar, Calabar",4.95019,8.349139
+55,POS Location 55,"389 Leslie Locks, University of Calabar, Calabar",4.949533,8.346923
+56,POS Location 56,"00266 Jay Village, University of Calabar, Calabar",4.954335,8.348117
+57,POS Location 57,"9870 Shawna Crest Suite 041, University of Calabar, Calabar",4.959664,8.325719
+58,POS Location 58,"21669 Gregory Falls, University of Calabar, Calabar",4.952301,8.334478
+59,POS Location 59,"97557 Kim Walk Suite 522, University of Calabar, Calabar",4.949426,8.34209
+60,POS Location 60,"81734 Carla Inlet Apt. 434, University of Calabar, Calabar",4.947363,8.343108
+61,POS Location 61,"0611 Scott Garden Apt. 294, University of Calabar, Calabar",4.971041,8.32832
+62,POS Location 62,"1250 Roach Stravenue, University of Calabar, Calabar",4.95384,8.346792
+63,POS Location 63,"7421 Jones Ford, University of Calabar, Calabar",4.97059,8.338318
+64,POS Location 64,"2255 Kyle Station Suite 385, University of Calabar, Calabar",4.971747,8.342941
+65,POS Location 65,"61459 Robbins Mission, University of Calabar, Calabar",4.958421,8.341667
+66,POS Location 66,"6992 Browning Ford, University of Calabar, Calabar",4.960849,8.346016
+67,POS Location 67,"3284 Burns Light Suite 339, University of Calabar, Calabar",4.947343,8.34287
+68,POS Location 68,"9482 Curry Crest Apt. 177, University of Calabar, Calabar",4.968085,8.35069
+69,POS Location 69,"77937 Tucker Mount Apt. 113, University of Calabar, Calabar",4.949329,8.339671
+70,POS Location 70,"85640 Michael Isle, University of Calabar, Calabar",4.956901,8.345638
+71,POS Location 71,"22599 David Isle, University of Calabar, Calabar",4.961745,8.336155
+72,POS Location 72,"94965 Mueller Mall, University of Calabar, Calabar",4.964993,8.326936
+73,POS Location 73,"08994 Ward Wells Apt. 447, University of Calabar, Calabar",4.944424,8.349742
+74,POS Location 74,"0840 Gregory Plains, University of Calabar, Calabar",4.960812,8.339888
+75,POS Location 75,"86341 Duffy River Apt. 712, University of Calabar, Calabar",4.952054,8.337808
+76,POS Location 76,"95559 James Plaza, University of Calabar, Calabar",4.95794,8.336219
+77,POS Location 77,"3145 Jack Garden Suite 149, University of Calabar, Calabar",4.946555,8.34441
+78,POS Location 78,"889 Marissa Glen, University of Calabar, Calabar",4.956351,8.345882
+79,POS Location 79,"4354 Jones Freeway, University of Calabar, Calabar",4.94532,8.336941
+80,POS Location 80,"6080 Alexis Mews Apt. 490, University of Calabar, Calabar",4.958034,8.330605
+81,POS Location 81,"091 Margaret Place, University of Calabar, Calabar",4.967016,8.35064
+82,POS Location 82,"62851 Laura Dam, University of Calabar, Calabar",4.951278,8.326003
+83,POS Location 83,"1231 Keith Trail Apt. 494, University of Calabar, Calabar",4.952432,8.351535
+84,POS Location 84,"25215 Ronnie Corners, University of Calabar, Calabar",4.970778,8.351836
+85,POS Location 85,"0400 Jefferson Shores, University of Calabar, Calabar",4.970383,8.339184
+86,POS Location 86,"5937 Wolf Lane, University of Calabar, Calabar",4.958045,8.332805
+87,POS Location 87,"98500 Sanchez Spurs, University of Calabar, Calabar",4.949375,8.325424
+88,POS Location 88,"0566 Edward Valley, University of Calabar, Calabar",4.948998,8.348703
+89,POS Location 89,"22041 Laura Via, University of Calabar, Calabar",4.951902,8.328772
+90,POS Location 90,"7541 Jillian Turnpike, University of Calabar, Calabar",4.945549,8.333978
+91,POS Location 91,"56928 Hicks Locks Apt. 977, University of Calabar, Calabar",4.943443,8.346194
+92,POS Location 92,"8835 Rebecca Port Suite 751, University of Calabar, Calabar",4.943834,8.346945
+93,POS Location 93,"88369 Heather Camp, University of Calabar, Calabar",4.952976,8.33665
+94,POS Location 94,"954 Mccarty Camp, University of Calabar, Calabar",4.971404,8.35494
+95,POS Location 95,"2530 Whitaker Lodge Suite 318, University of Calabar, Calabar",4.944948,8.326947
+96,POS Location 96,"0049 Wong River Apt. 333, University of Calabar, Calabar",4.96769,8.338367
+97,POS Location 97,"134 Terry Port, University of Calabar, Calabar",4.958783,8.330567
+98,POS Location 98,"66783 Stacie Rue, University of Calabar, Calabar",4.959758,8.331426
+99,POS Location 99,"8829 Walker Green, University of Calabar, Calabar",4.972464,8.343583
+100,POS Location 100,"8557 Santiago Rest Apt. 666, University of Calabar, Calabar",4.955122,8.334257
+101,POS Location 101,"6893 Frazier Isle, University of Calabar, Calabar",4.951149,8.34746
+102,POS Location 102,"04478 Deborah Corners Apt. 012, University of Calabar, Calabar",4.957525,8.351575
+103,POS Location 103,"33420 Hartman Centers, University of Calabar, Calabar",4.972783,8.352222
+104,POS Location 104,"012 Anthony Springs Suite 175, University of Calabar, Calabar",4.955827,8.350092
+105,POS Location 105,"2314 Williams Road, University of Calabar, Calabar",4.958324,8.346508
+106,POS Location 106,"780 Moyer Inlet, University of Calabar, Calabar",4.952098,8.343782
+107,POS Location 107,"819 Jose Shores, University of Calabar, Calabar",4.959132,8.354503
+108,POS Location 108,"3770 Courtney Coves Apt. 041, University of Calabar, Calabar",4.968413,8.349083
+109,POS Location 109,"586 Peterson Junctions Apt. 794, University of Calabar, Calabar",4.951068,8.336742
+110,POS Location 110,"92408 Ross Island, University of Calabar, Calabar",4.969178,8.338335
+111,POS Location 111,"8676 Susan Canyon Suite 080, University of Calabar, Calabar",4.964138,8.347864
+112,POS Location 112,"98068 Olsen Groves Suite 828, University of Calabar, Calabar",4.959156,8.336014
+113,POS Location 113,"65260 Black Square Suite 112, University of Calabar, Calabar",4.968118,8.340338
+114,POS Location 114,"046 Tina Spring, University of Calabar, Calabar",4.962491,8.341782
+115,POS Location 115,"4622 Sarah Tunnel, University of Calabar, Calabar",4.966609,8.342584
+116,POS Location 116,"23104 Scott Roads Suite 634, University of Calabar, Calabar",4.945054,8.347552
+117,POS Location 117,"89751 Salazar Viaduct, University of Calabar, Calabar",4.947446,8.332467
+118,POS Location 118,"752 Barton Shore, University of Calabar, Calabar",4.950762,8.351414
+119,POS Location 119,"425 Heather Junctions, University of Calabar, Calabar",4.961765,8.343705
+120,POS Location 120,"206 Goodwin Valleys, University of Calabar, Calabar",4.972829,8.328703
+121,POS Location 121,"181 Lisa Mall Apt. 566, University of Calabar, Calabar",4.97226,8.328534
+122,POS Location 122,"711 Ryan Lake, University of Calabar, Calabar",4.971875,8.344695
+123,POS Location 123,"487 Smith Falls Suite 289, University of Calabar, Calabar",4.945711,8.350219
+124,POS Location 124,"075 Tricia Freeway Suite 008, University of Calabar, Calabar",4.964996,8.346124
+125,POS Location 125,"70135 Chavez Turnpike Apt. 768, University of Calabar, Calabar",4.960755,8.332819
+126,POS Location 126,"8572 Morgan Parks, University of Calabar, Calabar",4.967692,8.336098
+127,POS Location 127,"166 Smith Port, University of Calabar, Calabar",4.948536,8.346074
+128,POS Location 128,"98781 Beth Square, University of Calabar, Calabar",4.954438,8.349596
+129,POS Location 129,"0591 Corey Gardens Suite 748, University of Calabar, Calabar",4.946816,8.330233
+130,POS Location 130,"6096 Perez Mill, University of Calabar, Calabar",4.962253,8.339417
+131,POS Location 131,"4254 Fowler Hills, University of Calabar, Calabar",4.962288,8.336141
+132,POS Location 132,"0966 Sarah Walks, University of Calabar, Calabar",4.948078,8.330703
+133,POS Location 133,"5336 Valencia Run Apt. 149, University of Calabar, Calabar",4.945977,8.329579
+134,POS Location 134,"20376 Samantha Squares Apt. 987, University of Calabar, Calabar",4.947311,8.326639
+135,POS Location 135,"9352 Adams Shoals, University of Calabar, Calabar",4.971689,8.325784
+136,POS Location 136,"89778 Michelle Way Suite 256, University of Calabar, Calabar",4.944277,8.351652
+137,POS Location 137,"0151 Kristen Roads Suite 867, University of Calabar, Calabar",4.965123,8.349696
+138,POS Location 138,"7251 Edwards Freeway Apt. 977, University of Calabar, Calabar",4.965376,8.326297
+139,POS Location 139,"84414 Klein Mission, University of Calabar, Calabar",4.945326,8.349289
+140,POS Location 140,"76519 Stephanie Expressway Suite 737, University of Calabar, Calabar",4.951634,8.32747
+141,POS Location 141,"377 Porter Dam Suite 180, University of Calabar, Calabar",4.958925,8.348558
+142,POS Location 142,"91040 Anderson Pass Suite 687, University of Calabar, Calabar",4.947724,8.325282
+143,POS Location 143,"1769 Adams Springs, University of Calabar, Calabar",4.947646,8.330984
+144,POS Location 144,"63031 Mikayla Terrace, University of Calabar, Calabar",4.949351,8.331247
+145,POS Location 145,"51579 Wheeler Avenue Suite 306, University of Calabar, Calabar",4.94813,8.342532
+146,POS Location 146,"924 Valenzuela Circle, University of Calabar, Calabar",4.948908,8.35175
+147,POS Location 147,"07590 Peter Brook, University of Calabar, Calabar",4.948494,8.336974
+148,POS Location 148,"642 Jones Villages Apt. 816, University of Calabar, Calabar",4.949483,8.34297
+149,POS Location 149,"6782 Thompson Stream Suite 357, University of Calabar, Calabar",4.948572,8.343969
+150,POS Location 150,"728 Allen Fields Suite 528, University of Calabar, Calabar",4.952573,8.328334
+151,POS Location 151,"478 Cox Fields Suite 881, University of Calabar, Calabar",4.967068,8.343337
+152,POS Location 152,"967 Walker Parks Apt. 341, University of Calabar, Calabar",4.970391,8.328711
+153,POS Location 153,"95566 Eric Roads Suite 835, University of Calabar, Calabar",4.944594,8.337102
+154,POS Location 154,"89311 Henry Village Apt. 312, University of Calabar, Calabar",4.962048,8.326882
+155,POS Location 155,"03884 Rhodes Shores Suite 402, University of Calabar, Calabar",4.966047,8.333444
+156,POS Location 156,"95900 Suarez Rest Apt. 191, University of Calabar, Calabar",4.971576,8.333452
+157,POS Location 157,"7747 Michael Mission, University of Calabar, Calabar",4.957129,8.328658
+158,POS Location 158,"082 Lucero Camp Apt. 334, University of Calabar, Calabar",4.964139,8.34772
+159,POS Location 159,"964 Rivera Squares, University of Calabar, Calabar",4.953923,8.342534
+160,POS Location 160,"88581 Todd Square Suite 403, University of Calabar, Calabar",4.970611,8.348503
+161,POS Location 161,"4599 Anderson Trail Apt. 741, University of Calabar, Calabar",4.945033,8.330929
+162,POS Location 162,"4436 Samantha Walks, University of Calabar, Calabar",4.968573,8.353979
+163,POS Location 163,"744 Bell Union Apt. 962, University of Calabar, Calabar",4.947237,8.337941
+164,POS Location 164,"70678 Wesley Brooks Apt. 279, University of Calabar, Calabar",4.965864,8.331891
+165,POS Location 165,"90734 Greene Ridges Apt. 137, University of Calabar, Calabar",4.972647,8.34747
+166,POS Location 166,"84016 Allen Drive Suite 708, University of Calabar, Calabar",4.963611,8.341433
+167,POS Location 167,"2315 Johnson Plains Suite 508, University of Calabar, Calabar",4.945633,8.338303
+168,POS Location 168,"770 Jeffrey Ways Suite 142, University of Calabar, Calabar",4.958217,8.352722
+169,POS Location 169,"0801 Matthew Course, University of Calabar, Calabar",4.967441,8.335993
+170,POS Location 170,"6577 Bartlett Prairie, University of Calabar, Calabar",4.96091,8.338642
+171,POS Location 171,"144 Yu Vista Apt. 159, University of Calabar, Calabar",4.955255,8.341905
+172,POS Location 172,"491 Julia Square Suite 786, University of Calabar, Calabar",4.945363,8.352934
+173,POS Location 173,"27130 Bailey Light Suite 849, University of Calabar, Calabar",4.948035,8.329517
+174,POS Location 174,"54245 Scott Points, University of Calabar, Calabar",4.949042,8.339555
+175,POS Location 175,"31813 Schultz Parkway Apt. 475, University of Calabar, Calabar",4.958468,8.329543
+176,POS Location 176,"22593 Kline Roads Suite 050, University of Calabar, Calabar",4.94627,8.335147
+177,POS Location 177,"696 Ellis Vista Suite 687, University of Calabar, Calabar",4.965569,8.334192
+178,POS Location 178,"6661 Miller Hill, University of Calabar, Calabar",4.958633,8.344149
+179,POS Location 179,"13377 Rebecca Trace Apt. 062, University of Calabar, Calabar",4.960825,8.348688
+180,POS Location 180,"19302 David Stream Suite 142, University of Calabar, Calabar",4.948963,8.349096
+181,POS Location 181,"1288 Lee Passage Apt. 227, University of Calabar, Calabar",4.951109,8.3292
+182,POS Location 182,"8878 Brown Shores Suite 197, University of Calabar, Calabar",4.972096,8.34209
+183,POS Location 183,"865 Taylor Divide, University of Calabar, Calabar",4.963289,8.344637
+184,POS Location 184,"354 Moore Parks, University of Calabar, Calabar",4.968994,8.34629
+185,POS Location 185,"294 Morgan Drive, University of Calabar, Calabar",4.954992,8.333501
+186,POS Location 186,"5690 Meyers Row, University of Calabar, Calabar",4.944662,8.334388
+187,POS Location 187,"2474 Fleming Path Suite 807, University of Calabar, Calabar",4.956755,8.351323
+188,POS Location 188,"30643 Shelly Throughway, University of Calabar, Calabar",4.943789,8.352648
+189,POS Location 189,"0581 Stephanie Points Apt. 051, University of Calabar, Calabar",4.969836,8.339442
+190,POS Location 190,"62814 Emily Inlet Suite 947, University of Calabar, Calabar",4.946603,8.349175
+191,POS Location 191,"910 Brown Avenue Apt. 261, University of Calabar, Calabar",4.964671,8.353316
+192,POS Location 192,"7032 Brandon Station, University of Calabar, Calabar",4.968652,8.331043
+193,POS Location 193,"48114 Bill Springs Suite 360, University of Calabar, Calabar",4.957135,8.334135
+194,POS Location 194,"316 Johnny Parks Apt. 618, University of Calabar, Calabar",4.954646,8.353101
+195,POS Location 195,"8588 Harry Summit, University of Calabar, Calabar",4.95259,8.328508
+196,POS Location 196,"2614 Donna Meadows Apt. 120, University of Calabar, Calabar",4.950678,8.35169
+197,POS Location 197,"0496 Kenneth Route, University of Calabar, Calabar",4.950971,8.325145
+198,POS Location 198,"7196 Wesley Heights Suite 742, University of Calabar, Calabar",4.955369,8.348576
+199,POS Location 199,"8101 Jarvis Plains, University of Calabar, Calabar",4.954667,8.349958
+200,POS Location 200,"3586 Mcintosh Roads, University of Calabar, Calabar",4.968556,8.350888
+201,POS Location 201,"7402 Kennedy Burg Suite 466, University of Calabar, Calabar",4.9627,8.336904
+202,POS Location 202,"7358 Cox Creek Apt. 384, University of Calabar, Calabar",4.944167,8.342896
+203,POS Location 203,"77012 Thompson Extension, University of Calabar, Calabar",4.9462,8.3383
+204,POS Location 204,"0563 Bell Courts, University of Calabar, Calabar",4.95524,8.341184
+205,POS Location 205,"641 Li Pass Apt. 076, University of Calabar, Calabar",4.961608,8.349148
+206,POS Location 206,"317 Torres Wall Suite 230, University of Calabar, Calabar",4.968675,8.353381
+207,POS Location 207,"107 Marcus Fork, University of Calabar, Calabar",4.94749,8.328421
+208,POS Location 208,"42193 Anna Villages, University of Calabar, Calabar",4.950444,8.343433
+209,POS Location 209,"1273 Brian Street, University of Calabar, Calabar",4.970361,8.344842
+210,POS Location 210,"6289 Melanie Light, University of Calabar, Calabar",4.965257,8.325402
+211,POS Location 211,"3702 Holmes Causeway Suite 772, University of Calabar, Calabar",4.94995,8.327289
+212,POS Location 212,"03517 Brooks Station Apt. 012, University of Calabar, Calabar",4.951052,8.344111
+213,POS Location 213,"886 Ball Turnpike Suite 973, University of Calabar, Calabar",4.952136,8.334913
+214,POS Location 214,"0889 Pollard Junction Apt. 874, University of Calabar, Calabar",4.971484,8.338633
+215,POS Location 215,"3089 Lozano Forks Suite 595, University of Calabar, Calabar",4.949202,8.338293
+216,POS Location 216,"28626 Walsh Fort, University of Calabar, Calabar",4.950024,8.345809
+217,POS Location 217,"67029 Bell Overpass Apt. 139, University of Calabar, Calabar",4.962859,8.34806
+218,POS Location 218,"776 Miller Cliff Suite 715, University of Calabar, Calabar",4.969309,8.341683
+219,POS Location 219,"01900 Cruz Bridge, University of Calabar, Calabar",4.970912,8.327807
+220,POS Location 220,"7039 Martin Drive, University of Calabar, Calabar",4.969259,8.327122
+221,POS Location 221,"83780 Kenneth Corner Suite 202, University of Calabar, Calabar",4.962976,8.329558
+222,POS Location 222,"037 Jennifer Trail Apt. 381, University of Calabar, Calabar",4.952262,8.345239
+223,POS Location 223,"722 Webb Path Apt. 762, University of Calabar, Calabar",4.972938,8.350703
+224,POS Location 224,"478 Alvarado Plains, University of Calabar, Calabar",4.964229,8.347928
+225,POS Location 225,"67609 Howard Prairie, University of Calabar, Calabar",4.957272,8.351589
+226,POS Location 226,"462 Acosta Villages Apt. 462, University of Calabar, Calabar",4.948821,8.34747
+227,POS Location 227,"747 Kurt Villages, University of Calabar, Calabar",4.946495,8.342355
+228,POS Location 228,"621 Figueroa Views Apt. 989, University of Calabar, Calabar",4.958206,8.326163
+229,POS Location 229,"30254 Martinez Wells, University of Calabar, Calabar",4.952201,8.334656
+230,POS Location 230,"8473 Davis Square, University of Calabar, Calabar",4.962089,8.331495
+231,POS Location 231,"789 Byrd Islands, University of Calabar, Calabar",4.95763,8.345652
+232,POS Location 232,"8154 Christine Orchard, University of Calabar, Calabar",4.945222,8.33279
+233,POS Location 233,"499 Hunter Rest Apt. 413, University of Calabar, Calabar",4.953586,8.342625
+234,POS Location 234,"72515 French Meadow Suite 207, University of Calabar, Calabar",4.945136,8.325239
+235,POS Location 235,"8352 Wilson Extensions Suite 950, University of Calabar, Calabar",4.953444,8.329838
+236,POS Location 236,"728 Erin Vista Suite 852, University of Calabar, Calabar",4.949192,8.335256
+237,POS Location 237,"48978 Kelly Run Apt. 091, University of Calabar, Calabar",4.954699,8.35174
+238,POS Location 238,"945 Timothy Pass Apt. 797, University of Calabar, Calabar",4.950782,8.339391
+239,POS Location 239,"666 Stephen Unions, University of Calabar, Calabar",4.967286,8.347217
+240,POS Location 240,"793 Donald Mall Apt. 683, University of Calabar, Calabar",4.962536,8.325047
+241,POS Location 241,"2021 Rita Parks Suite 876, University of Calabar, Calabar",4.955398,8.33492
+242,POS Location 242,"56973 Joshua Trail, University of Calabar, Calabar",4.972311,8.34825
+243,POS Location 243,"37775 Steven Fields, University of Calabar, Calabar",4.954031,8.33038
+244,POS Location 244,"1637 Jackson Cliff Suite 571, University of Calabar, Calabar",4.959775,8.343997
+245,POS Location 245,"719 Johnson Mountains Apt. 298, University of Calabar, Calabar",4.962409,8.350551
+246,POS Location 246,"751 Kimberly Branch Apt. 444, University of Calabar, Calabar",4.969287,8.351878
+247,POS Location 247,"169 Maria Crest, University of Calabar, Calabar",4.965314,8.32954
+248,POS Location 248,"580 Hannah Corner Apt. 288, University of Calabar, Calabar",4.943046,8.352534
+249,POS Location 249,"5564 Victoria Fort, University of Calabar, Calabar",4.95448,8.326149
+250,POS Location 250,"004 Briana Viaduct, University of Calabar, Calabar",4.943207,8.345936
+251,POS Location 251,"151 Gail Field Apt. 023, University of Calabar, Calabar",4.946914,8.334341
+252,POS Location 252,"324 Shepherd Loop Suite 436, University of Calabar, Calabar",4.972666,8.337732
+253,POS Location 253,"2664 Adams Spur Apt. 475, University of Calabar, Calabar",4.963417,8.349302
+254,POS Location 254,"9449 Hahn Courts, University of Calabar, Calabar",4.947356,8.334572
+255,POS Location 255,"661 Watkins Lodge, University of Calabar, Calabar",4.943394,8.326705
+256,POS Location 256,"100 Campbell Dam, University of Calabar, Calabar",4.954344,8.343431
+257,POS Location 257,"43932 Patterson Street, University of Calabar, Calabar",4.972618,8.33822
+258,POS Location 258,"6296 Jensen Cliff Apt. 012, University of Calabar, Calabar",4.946519,8.348808
+259,POS Location 259,"880 Joshua Burgs, University of Calabar, Calabar",4.959006,8.336641
+260,POS Location 260,"39012 Sweeney Pass Suite 559, University of Calabar, Calabar",4.959618,8.341318
+261,POS Location 261,"90384 Garcia Mews, University of Calabar, Calabar",4.947482,8.332097
+262,POS Location 262,"6547 Stark Trafficway Suite 908, University of Calabar, Calabar",4.947029,8.346012
+263,POS Location 263,"457 Courtney Roads Apt. 296, University of Calabar, Calabar",4.957882,8.333966
+264,POS Location 264,"61874 Jones Springs Apt. 407, University of Calabar, Calabar",4.961219,8.334904
+265,POS Location 265,"211 Katie Ports Apt. 928, University of Calabar, Calabar",4.96932,8.333689
+266,POS Location 266,"332 Tamara Fort Apt. 610, University of Calabar, Calabar",4.968781,8.337079
+267,POS Location 267,"812 Ortiz Park, University of Calabar, Calabar",4.952613,8.336281
+268,POS Location 268,"224 Shirley Creek Apt. 778, University of Calabar, Calabar",4.9502,8.352145
+269,POS Location 269,"5060 Garza Springs, University of Calabar, Calabar",4.955446,8.335834
+270,POS Location 270,"140 Joshua Station, University of Calabar, Calabar",4.958513,8.329359
+271,POS Location 271,"75904 Allen Ramp, University of Calabar, Calabar",4.971952,8.334858
+272,POS Location 272,"0655 Young Station, University of Calabar, Calabar",4.965027,8.354558
+273,POS Location 273,"17285 Hopkins Crossroad, University of Calabar, Calabar",4.954377,8.336249
+274,POS Location 274,"096 John Summit, University of Calabar, Calabar",4.948706,8.336204
+275,POS Location 275,"344 Virginia Lodge, University of Calabar, Calabar",4.960264,8.338376
+276,POS Location 276,"9342 Thornton Island, University of Calabar, Calabar",4.958467,8.347135
+277,POS Location 277,"8882 White Road Suite 672, University of Calabar, Calabar",4.944512,8.340235
+278,POS Location 278,"19085 Kyle Shoals Suite 252, University of Calabar, Calabar",4.970398,8.348015
+279,POS Location 279,"70551 Curtis Knoll Apt. 390, University of Calabar, Calabar",4.949834,8.326735
+280,POS Location 280,"553 Christian Course Apt. 229, University of Calabar, Calabar",4.966689,8.353754
+281,POS Location 281,"463 Henderson Plains, University of Calabar, Calabar",4.960907,8.342897
+282,POS Location 282,"507 Laura Creek Suite 149, University of Calabar, Calabar",4.969665,8.334688
+283,POS Location 283,"10546 Kevin Well, University of Calabar, Calabar",4.955707,8.325624
+284,POS Location 284,"6671 Angel Squares, University of Calabar, Calabar",4.968307,8.345361
+285,POS Location 285,"414 Donna Prairie Apt. 864, University of Calabar, Calabar",4.957923,8.345415
+286,POS Location 286,"972 Fritz Skyway, University of Calabar, Calabar",4.945028,8.331913
+287,POS Location 287,"69194 Stuart Summit Suite 939, University of Calabar, Calabar",4.95532,8.329959
+288,POS Location 288,"4652 Travis Corners Apt. 261, University of Calabar, Calabar",4.971334,8.348074
+289,POS Location 289,"521 Sanchez Valley, University of Calabar, Calabar",4.944359,8.340237
+290,POS Location 290,"343 Miller Ford, University of Calabar, Calabar",4.972631,8.339709
+291,POS Location 291,"595 Baldwin Lights Suite 239, University of Calabar, Calabar",4.947302,8.341754
+292,POS Location 292,"34665 Green Loaf, University of Calabar, Calabar",4.956369,8.336475
+293,POS Location 293,"60382 Jeanne Square, University of Calabar, Calabar",4.961784,8.334424
+294,POS Location 294,"23880 Jones Stravenue, University of Calabar, Calabar",4.970436,8.337094
+295,POS Location 295,"936 Darlene Expressway, University of Calabar, Calabar",4.972576,8.341321
+296,POS Location 296,"461 Stewart Mill, University of Calabar, Calabar",4.95953,8.345563
+297,POS Location 297,"3635 Austin Manor Suite 143, University of Calabar, Calabar",4.951128,8.351626
+298,POS Location 298,"87763 Salazar Shoals, University of Calabar, Calabar",4.958852,8.35458
+299,POS Location 299,"76952 Brent Canyon, University of Calabar, Calabar",4.955498,8.342469
+300,POS Location 300,"684 Daniel Avenue, University of Calabar, Calabar",4.957225,8.331305
+301,POS Location 301,"860 Hammond Union Apt. 314, University of Calabar, Calabar",4.948744,8.351424
+302,POS Location 302,"847 Jason Unions Suite 276, University of Calabar, Calabar",4.960472,8.345912
+303,POS Location 303,"77934 Zachary Rapid Apt. 500, University of Calabar, Calabar",4.969589,8.331134
+304,POS Location 304,"0007 Garcia Valleys Apt. 952, University of Calabar, Calabar",4.963355,8.339403
+305,POS Location 305,"788 Watts Via, University of Calabar, Calabar",4.972644,8.326016
+306,POS Location 306,"7263 Butler Pass Suite 032, University of Calabar, Calabar",4.966983,8.326663
+307,POS Location 307,"9813 Carlos Flats, University of Calabar, Calabar",4.947173,8.327357
+308,POS Location 308,"9616 George Common, University of Calabar, Calabar",4.969297,8.345247
+309,POS Location 309,"177 Bradley Street, University of Calabar, Calabar",4.943575,8.351232
+310,POS Location 310,"00354 Jones Spring, University of Calabar, Calabar",4.953389,8.335008
+311,POS Location 311,"49556 Rodriguez Union Suite 252, University of Calabar, Calabar",4.954173,8.347402
+312,POS Location 312,"08868 Leonard Ridges, University of Calabar, Calabar",4.966024,8.326709
+313,POS Location 313,"03778 Mary Terrace, University of Calabar, Calabar",4.945412,8.339954
+314,POS Location 314,"65422 Anderson Lakes, University of Calabar, Calabar",4.944544,8.326281
+315,POS Location 315,"960 Glover Road, University of Calabar, Calabar",4.957873,8.327544
+316,POS Location 316,"4044 Nancy Plains, University of Calabar, Calabar",4.963806,8.329523
+317,POS Location 317,"353 Carter Mills Suite 160, University of Calabar, Calabar",4.959438,8.328899
+318,POS Location 318,"12671 Chase Rue Suite 507, University of Calabar, Calabar",4.947507,8.350931
+319,POS Location 319,"86491 Brandon Avenue Apt. 065, University of Calabar, Calabar",4.962928,8.351356
+320,POS Location 320,"08480 Bailey Brooks Suite 041, University of Calabar, Calabar",4.949997,8.330792
+321,POS Location 321,"590 Nicholas Wall, University of Calabar, Calabar",4.964156,8.336128
+322,POS Location 322,"99062 Mark Isle, University of Calabar, Calabar",4.963653,8.325244
+323,POS Location 323,"47986 Green Drive, University of Calabar, Calabar",4.952863,8.342687
+324,POS Location 324,"26402 Robbins Station Apt. 140, University of Calabar, Calabar",4.96316,8.352122
+325,POS Location 325,"6832 Gomez Station Suite 576, University of Calabar, Calabar",4.955752,8.334707
+326,POS Location 326,"017 Beth Light, University of Calabar, Calabar",4.962733,8.32957
+327,POS Location 327,"580 Angela Wells, University of Calabar, Calabar",4.945711,8.345543
+328,POS Location 328,"90460 Jacqueline Valleys Apt. 856, University of Calabar, Calabar",4.966287,8.327796
+329,POS Location 329,"580 Gill Coves, University of Calabar, Calabar",4.968154,8.329945
+330,POS Location 330,"917 Gardner Route Suite 515, University of Calabar, Calabar",4.96526,8.328864
+331,POS Location 331,"72071 Carlos Mews Suite 501, University of Calabar, Calabar",4.953503,8.354186
+332,POS Location 332,"530 Kerr Spurs, University of Calabar, Calabar",4.968037,8.335858
+333,POS Location 333,"2165 Holder Valley Suite 561, University of Calabar, Calabar",4.961417,8.353643
+334,POS Location 334,"372 David Plains, University of Calabar, Calabar",4.967934,8.350296
+335,POS Location 335,"7275 Hooper Gateway Suite 762, University of Calabar, Calabar",4.959001,8.35366
+336,POS Location 336,"3716 Stephen Rapid, University of Calabar, Calabar",4.953731,8.329826
+337,POS Location 337,"5844 Stephens Village Suite 463, University of Calabar, Calabar",4.956894,8.334372
+338,POS Location 338,"0030 Douglas Drives Apt. 039, University of Calabar, Calabar",4.958456,8.337
+339,POS Location 339,"154 Fernandez Manors, University of Calabar, Calabar",4.959262,8.338552
+340,POS Location 340,"9000 Williamson Lights Apt. 277, University of Calabar, Calabar",4.943524,8.338951
+341,POS Location 341,"6742 Ross Locks Suite 379, University of Calabar, Calabar",4.967548,8.353295
+342,POS Location 342,"87057 Barry Street Suite 063, University of Calabar, Calabar",4.964716,8.342937
+343,POS Location 343,"746 Rubio Hill, University of Calabar, Calabar",4.963027,8.341198
+344,POS Location 344,"7135 Kathleen Valley Apt. 212, University of Calabar, Calabar",4.948716,8.344376
+345,POS Location 345,"99641 Taylor Pines, University of Calabar, Calabar",4.958964,8.354019
+346,POS Location 346,"5275 Lawrence Knoll Apt. 103, University of Calabar, Calabar",4.948826,8.34123
+347,POS Location 347,"35206 Ellis Neck Apt. 680, University of Calabar, Calabar",4.945874,8.334324
+348,POS Location 348,"386 Anita Light Apt. 590, University of Calabar, Calabar",4.966027,8.353251
+349,POS Location 349,"9579 Flores Spring Suite 150, University of Calabar, Calabar",4.972739,8.334192
+350,POS Location 350,"1411 Gregory Burgs Suite 895, University of Calabar, Calabar",4.961529,8.339559
+351,POS Location 351,"303 Lauren Hollow Suite 766, University of Calabar, Calabar",4.965045,8.351899
+352,POS Location 352,"718 Sherman Divide, University of Calabar, Calabar",4.951427,8.352084
+353,POS Location 353,"900 Ashley Road, University of Calabar, Calabar",4.957726,8.329028
+354,POS Location 354,"904 Mckee Crest, University of Calabar, Calabar",4.972468,8.351867
+355,POS Location 355,"37539 Wiley Terrace Apt. 237, University of Calabar, Calabar",4.963627,8.334989
+356,POS Location 356,"458 Rios Inlet, University of Calabar, Calabar",4.963455,8.352294
+357,POS Location 357,"083 Williamson Light, University of Calabar, Calabar",4.971912,8.329723
+358,POS Location 358,"47798 Oneill Court Apt. 115, University of Calabar, Calabar",4.955407,8.348229
+359,POS Location 359,"269 Clark Bridge, University of Calabar, Calabar",4.96512,8.326554
+360,POS Location 360,"984 Katelyn Extension, University of Calabar, Calabar",4.964466,8.350166
+361,POS Location 361,"00202 Frederick Camp Apt. 199, University of Calabar, Calabar",4.970665,8.344268
+362,POS Location 362,"6729 Joseph Track Suite 782, University of Calabar, Calabar",4.94683,8.341326
+363,POS Location 363,"20125 Olson Crescent, University of Calabar, Calabar",4.965991,8.338553
+364,POS Location 364,"405 Mackenzie Junctions Suite 728, University of Calabar, Calabar",4.951419,8.343561
+365,POS Location 365,"1218 John Point Apt. 284, University of Calabar, Calabar",4.965271,8.352132
+366,POS Location 366,"0908 Griffith Street Apt. 910, University of Calabar, Calabar",4.960226,8.329348
+367,POS Location 367,"6327 Scott Harbor, University of Calabar, Calabar",4.960372,8.330131
+368,POS Location 368,"676 Amy Light, University of Calabar, Calabar",4.950634,8.332705
+369,POS Location 369,"23364 Devin Glen Suite 819, University of Calabar, Calabar",4.950227,8.341566
+370,POS Location 370,"676 Felicia Way Suite 302, University of Calabar, Calabar",4.949858,8.349839
+371,POS Location 371,"669 Sanchez Circles Apt. 775, University of Calabar, Calabar",4.964956,8.351988
+372,POS Location 372,"9173 Gordon Extension Suite 672, University of Calabar, Calabar",4.95432,8.328866
+373,POS Location 373,"37132 Long Fall Apt. 277, University of Calabar, Calabar",4.969022,8.333083
+374,POS Location 374,"384 Ann Vista Suite 579, University of Calabar, Calabar",4.948276,8.326229
+375,POS Location 375,"633 Tony Knoll Suite 731, University of Calabar, Calabar",4.958795,8.342003
+376,POS Location 376,"61213 Martinez Ports Apt. 178, University of Calabar, Calabar",4.95019,8.331081
+377,POS Location 377,"58938 Don Knolls Suite 446, University of Calabar, Calabar",4.953297,8.348342
+378,POS Location 378,"6947 Henry Locks Apt. 704, University of Calabar, Calabar",4.964724,8.349213
+379,POS Location 379,"2950 Mcdowell Port, University of Calabar, Calabar",4.956457,8.334433
+380,POS Location 380,"32888 Kara Camp, University of Calabar, Calabar",4.948131,8.344394
+381,POS Location 381,"00671 Patrick Route, University of Calabar, Calabar",4.95281,8.335192
+382,POS Location 382,"5924 Cody Wells Apt. 846, University of Calabar, Calabar",4.943245,8.326019
+383,POS Location 383,"0212 Jennifer Mountain Suite 083, University of Calabar, Calabar",4.965785,8.332559
+384,POS Location 384,"1498 Morgan Burgs Apt. 042, University of Calabar, Calabar",4.953401,8.351268
+385,POS Location 385,"332 Julie Orchard, University of Calabar, Calabar",4.96415,8.34331
+386,POS Location 386,"7578 William Freeway, University of Calabar, Calabar",4.96306,8.347299
+387,POS Location 387,"4723 Andersen Station, University of Calabar, Calabar",4.943702,8.336638
+388,POS Location 388,"4805 Johnson Inlet Apt. 865, University of Calabar, Calabar",4.944636,8.33967
+389,POS Location 389,"888 Brittany Flat, University of Calabar, Calabar",4.956294,8.338992
+390,POS Location 390,"379 Paula Parks, University of Calabar, Calabar",4.944575,8.327794
+391,POS Location 391,"50910 Pratt Village, University of Calabar, Calabar",4.96865,8.351008
+392,POS Location 392,"80348 Jackson Trafficway Apt. 813, University of Calabar, Calabar",4.956326,8.330698
+393,POS Location 393,"2272 Christopher Garden Suite 200, University of Calabar, Calabar",4.971909,8.333407
+394,POS Location 394,"7795 Isaac Radial, University of Calabar, Calabar",4.970688,8.335903
+395,POS Location 395,"267 Cunningham Ford, University of Calabar, Calabar",4.972404,8.329654
+396,POS Location 396,"27033 Scott Corner, University of Calabar, Calabar",4.968919,8.343011
+397,POS Location 397,"276 Le Brook, University of Calabar, Calabar",4.966596,8.348912
+398,POS Location 398,"19539 Connor Ports, University of Calabar, Calabar",4.946961,8.326455
+399,POS Location 399,"83497 Boyle Creek Apt. 599, University of Calabar, Calabar",4.947842,8.344806
+400,POS Location 400,"93998 Bryan Underpass Suite 681, University of Calabar, Calabar",4.949573,8.352441
+401,POS Location 401,"812 Cook Via, University of Calabar, Calabar",4.95355,8.335153
+402,POS Location 402,"61785 Karen Gateway, University of Calabar, Calabar",4.96814,8.343057
+403,POS Location 403,"202 Matthew Junction, University of Calabar, Calabar",4.962566,8.343057
+404,POS Location 404,"205 Rush Circles Suite 146, University of Calabar, Calabar",4.95128,8.342862
+405,POS Location 405,"60708 Teresa Courts, University of Calabar, Calabar",4.962359,8.340516
+406,POS Location 406,"71830 David Knoll, University of Calabar, Calabar",4.97069,8.343071
+407,POS Location 407,"374 Jonathan Haven, University of Calabar, Calabar",4.953924,8.328377
+408,POS Location 408,"495 Sandra Gardens Suite 531, University of Calabar, Calabar",4.969384,8.341735
+409,POS Location 409,"5032 Herrera Alley, University of Calabar, Calabar",4.959638,8.352588
+410,POS Location 410,"454 Escobar Centers Suite 336, University of Calabar, Calabar",4.965837,8.352709
+411,POS Location 411,"399 Bender Oval Suite 679, University of Calabar, Calabar",4.954506,8.329595
+412,POS Location 412,"28382 Haley Trafficway Apt. 021, University of Calabar, Calabar",4.96794,8.339517
+413,POS Location 413,"4683 Sherry Squares Suite 105, University of Calabar, Calabar",4.947798,8.355
+414,POS Location 414,"2139 Jones Plaza Apt. 858, University of Calabar, Calabar",4.953771,8.336554
+415,POS Location 415,"570 Kelly Port Apt. 964, University of Calabar, Calabar",4.959342,8.325297
+416,POS Location 416,"85986 Sarah Spur, University of Calabar, Calabar",4.953552,8.344196
+417,POS Location 417,"05405 Taylor Squares, University of Calabar, Calabar",4.958961,8.343394
+418,POS Location 418,"604 William Hill Apt. 263, University of Calabar, Calabar",4.949645,8.326404
+419,POS Location 419,"7911 Todd Union Suite 743, University of Calabar, Calabar",4.943752,8.34368
+420,POS Location 420,"2254 Betty Neck Suite 049, University of Calabar, Calabar",4.954205,8.348024
+421,POS Location 421,"1823 Anderson Corner, University of Calabar, Calabar",4.958619,8.327158
+422,POS Location 422,"21958 Salazar Fords, University of Calabar, Calabar",4.959064,8.340746
+423,POS Location 423,"044 Danielle Forks, University of Calabar, Calabar",4.959271,8.342797
+424,POS Location 424,"376 Buchanan Harbors Suite 070, University of Calabar, Calabar",4.960405,8.347216
+425,POS Location 425,"597 Allen Circles Suite 610, University of Calabar, Calabar",4.955955,8.354278
+426,POS Location 426,"54440 Leach Common, University of Calabar, Calabar",4.955554,8.34692
+427,POS Location 427,"544 Patterson Radial Apt. 032, University of Calabar, Calabar",4.947093,8.325553
+428,POS Location 428,"11641 Jennifer Key, University of Calabar, Calabar",4.950889,8.340104
+429,POS Location 429,"3551 Hector Parkway Apt. 438, University of Calabar, Calabar",4.972583,8.349169
+430,POS Location 430,"3411 Howell Motorway Apt. 785, University of Calabar, Calabar",4.945262,8.344636
+431,POS Location 431,"13001 Walters Prairie Suite 030, University of Calabar, Calabar",4.959416,8.333931
+432,POS Location 432,"755 Crystal Light Suite 798, University of Calabar, Calabar",4.959913,8.349587
+433,POS Location 433,"788 Rachel Views, University of Calabar, Calabar",4.958993,8.333633
+434,POS Location 434,"935 Luna Point Suite 916, University of Calabar, Calabar",4.948899,8.341699
+435,POS Location 435,"6994 Lewis Street Apt. 442, University of Calabar, Calabar",4.944752,8.331938
+436,POS Location 436,"0582 William Branch, University of Calabar, Calabar",4.954984,8.351055
+437,POS Location 437,"155 Noble Dam Suite 966, University of Calabar, Calabar",4.962399,8.349334
+438,POS Location 438,"35668 Virginia Point, University of Calabar, Calabar",4.965489,8.351206
+439,POS Location 439,"64719 Torres Fall, University of Calabar, Calabar",4.947324,8.347883
+440,POS Location 440,"852 Mccullough Pines, University of Calabar, Calabar",4.956169,8.336919
+441,POS Location 441,"2211 Timothy Way, University of Calabar, Calabar",4.945468,8.327512
+442,POS Location 442,"7045 Stephen Valley Apt. 901, University of Calabar, Calabar",4.958777,8.331797
+443,POS Location 443,"23315 Amanda Forges, University of Calabar, Calabar",4.969372,8.348112
+444,POS Location 444,"997 Misty Road, University of Calabar, Calabar",4.971079,8.345058
+445,POS Location 445,"482 Horton Field, University of Calabar, Calabar",4.960067,8.346336
+446,POS Location 446,"47032 James Views, University of Calabar, Calabar",4.95972,8.346605
+447,POS Location 447,"3217 Anthony Radial Suite 418, University of Calabar, Calabar",4.967392,8.339319
+448,POS Location 448,"999 Nancy Lodge Apt. 045, University of Calabar, Calabar",4.954678,8.342854
+449,POS Location 449,"2823 Colleen Center Apt. 660, University of Calabar, Calabar",4.962753,8.338038
+450,POS Location 450,"45182 Benjamin Plaza Suite 858, University of Calabar, Calabar",4.968785,8.348575
+451,POS Location 451,"256 Rogers Corners, University of Calabar, Calabar",4.95295,8.34188
+452,POS Location 452,"398 Taylor Roads, University of Calabar, Calabar",4.972574,8.337094
+453,POS Location 453,"219 Padilla Road, University of Calabar, Calabar",4.952037,8.349571
+454,POS Location 454,"946 William Squares, University of Calabar, Calabar",4.955087,8.352918
+455,POS Location 455,"333 Henry Wall Suite 883, University of Calabar, Calabar",4.961378,8.330357
+456,POS Location 456,"5400 Solis Via, University of Calabar, Calabar",4.949475,8.346408
+457,POS Location 457,"994 Prince View Suite 611, University of Calabar, Calabar",4.960142,8.334235
+458,POS Location 458,"026 Maldonado Run Suite 290, University of Calabar, Calabar",4.969203,8.341042
+459,POS Location 459,"4791 Grant Harbors Apt. 279, University of Calabar, Calabar",4.960006,8.341491
+460,POS Location 460,"2698 Jason Hills Apt. 572, University of Calabar, Calabar",4.96187,8.336882
+461,POS Location 461,"05952 Paul Fort, University of Calabar, Calabar",4.957085,8.328725
+462,POS Location 462,"498 Mark Views, University of Calabar, Calabar",4.954509,8.34671
+463,POS Location 463,"92163 Kimberly Throughway Apt. 688, University of Calabar, Calabar",4.946566,8.331367
+464,POS Location 464,"4986 Sanchez Stravenue, University of Calabar, Calabar",4.969588,8.345182
+465,POS Location 465,"4610 Williams Common Apt. 391, University of Calabar, Calabar",4.964092,8.330537
+466,POS Location 466,"173 Campbell Manors, University of Calabar, Calabar",4.965301,8.342935
+467,POS Location 467,"2651 Carney Mountain Apt. 918, University of Calabar, Calabar",4.964728,8.334321
+468,POS Location 468,"09882 David Lights Apt. 849, University of Calabar, Calabar",4.954215,8.339153
+469,POS Location 469,"396 Bridges Island, University of Calabar, Calabar",4.968001,8.340915
+470,POS Location 470,"32778 Dustin Locks Apt. 026, University of Calabar, Calabar",4.954703,8.342108
+471,POS Location 471,"132 Hicks Mount Apt. 576, University of Calabar, Calabar",4.947452,8.337646
+472,POS Location 472,"36911 Tracy Rue, University of Calabar, Calabar",4.95232,8.352585
+473,POS Location 473,"4785 Rodriguez Avenue, University of Calabar, Calabar",4.956052,8.349616
+474,POS Location 474,"3456 Lewis Coves Apt. 065, University of Calabar, Calabar",4.962393,8.326013
+475,POS Location 475,"6163 Kelly Forges Apt. 633, University of Calabar, Calabar",4.959598,8.340402
+476,POS Location 476,"3468 Collins Ferry Apt. 950, University of Calabar, Calabar",4.962494,8.339022
+477,POS Location 477,"719 Williams Path, University of Calabar, Calabar",4.952856,8.328216
+478,POS Location 478,"288 Eric Causeway Apt. 266, University of Calabar, Calabar",4.960721,8.350145
+479,POS Location 479,"7243 Jesus Curve Suite 781, University of Calabar, Calabar",4.96108,8.330484
+480,POS Location 480,"0344 Jeffrey Branch Suite 536, University of Calabar, Calabar",4.96462,8.337192
+481,POS Location 481,"6329 Mcneil Port, University of Calabar, Calabar",4.960859,8.340488
+482,POS Location 482,"44392 Miller Crossing Apt. 706, University of Calabar, Calabar",4.944356,8.3347
+483,POS Location 483,"8595 Smith Lock, University of Calabar, Calabar",4.944549,8.339415
+484,POS Location 484,"53046 Rice Summit, University of Calabar, Calabar",4.956803,8.328535
+485,POS Location 485,"62675 Brent Cliffs Suite 873, University of Calabar, Calabar",4.944465,8.352817
+486,POS Location 486,"08072 Escobar Shore Suite 211, University of Calabar, Calabar",4.966224,8.348389
+487,POS Location 487,"78214 Tina Path Apt. 025, University of Calabar, Calabar",4.945037,8.331093
+488,POS Location 488,"5862 Jessica Wall, University of Calabar, Calabar",4.943314,8.350515
+489,POS Location 489,"396 Tina Point, University of Calabar, Calabar",4.954536,8.332056
+490,POS Location 490,"11210 Cindy Causeway Apt. 764, University of Calabar, Calabar",4.954642,8.342562
+491,POS Location 491,"2414 Perez Station Suite 024, University of Calabar, Calabar",4.961888,8.3505
+492,POS Location 492,"9042 Lee Spring Suite 624, University of Calabar, Calabar",4.953894,8.352747
+493,POS Location 493,"9304 Cox Mission, University of Calabar, Calabar",4.95044,8.333307
+494,POS Location 494,"8138 Samantha Field, University of Calabar, Calabar",4.959618,8.329135
+495,POS Location 495,"301 Sanford Rue Suite 790, University of Calabar, Calabar",4.961362,8.329154
+496,POS Location 496,"681 Meyer Groves, University of Calabar, Calabar",4.960905,8.341601
+497,POS Location 497,"49047 Michele Summit, University of Calabar, Calabar",4.962648,8.354246
+498,POS Location 498,"02996 David Track, University of Calabar, Calabar",4.943708,8.350706
+499,POS Location 499,"85590 Reeves Knoll, University of Calabar, Calabar",4.961332,8.352411
+500,POS Location 500,"885 Carla Spurs, University of Calabar, Calabar",4.956436,8.332029
+501,POS Location 501,"318 Torres Inlet, University of Calabar, Calabar",4.958715,8.346621
+502,POS Location 502,"2072 Cobb Glen Apt. 906, University of Calabar, Calabar",4.964845,8.342608
+503,POS Location 503,"871 Reyes Circle, University of Calabar, Calabar",4.969213,8.343486
+504,POS Location 504,"3401 Johnson Gardens, University of Calabar, Calabar",4.945568,8.346363
+505,POS Location 505,"78444 House Circles Suite 532, University of Calabar, Calabar",4.949239,8.341938
+506,POS Location 506,"003 Marissa Streets, University of Calabar, Calabar",4.966403,8.337688
+507,POS Location 507,"90906 Harris Centers, University of Calabar, Calabar",4.95502,8.333024
+508,POS Location 508,"69429 Moore Squares Apt. 750, University of Calabar, Calabar",4.950985,8.344723
+509,POS Location 509,"8626 Martinez Locks, University of Calabar, Calabar",4.962597,8.327952
+510,POS Location 510,"454 Brittany Isle, University of Calabar, Calabar",4.965424,8.325348
+511,POS Location 511,"1381 Cross Bypass Apt. 597, University of Calabar, Calabar",4.955191,8.339054
+512,POS Location 512,"551 Johnson Mall, University of Calabar, Calabar",4.956473,8.338446
+513,POS Location 513,"594 Hensley Burg Apt. 163, University of Calabar, Calabar",4.954881,8.342291
+514,POS Location 514,"13750 Rocha Drive, University of Calabar, Calabar",4.951731,8.343773
+515,POS Location 515,"2527 Caitlin Trafficway, University of Calabar, Calabar",4.956516,8.347525
+516,POS Location 516,"49672 Ryan Gardens Apt. 834, University of Calabar, Calabar",4.94567,8.328223
+517,POS Location 517,"158 Gabriel Ville Suite 291, University of Calabar, Calabar",4.965783,8.326829
+518,POS Location 518,"3674 Daniel Expressway, University of Calabar, Calabar",4.96169,8.341238
+519,POS Location 519,"808 Warner Point Suite 373, University of Calabar, Calabar",4.955348,8.333236
+520,POS Location 520,"97476 Adams Row, University of Calabar, Calabar",4.948645,8.344173
+521,POS Location 521,"742 Jones Wall Apt. 593, University of Calabar, Calabar",4.966317,8.342733
+522,POS Location 522,"9626 Jose Falls Suite 259, University of Calabar, Calabar",4.94989,8.33859
+523,POS Location 523,"924 Medina Lakes Apt. 467, University of Calabar, Calabar",4.955881,8.352422
+524,POS Location 524,"0530 Anthony Center Apt. 046, University of Calabar, Calabar",4.967191,8.326646
+525,POS Location 525,"7378 Jennifer View Apt. 083, University of Calabar, Calabar",4.952389,8.344131
+526,POS Location 526,"3283 Rebecca Spring, University of Calabar, Calabar",4.952555,8.352068
+527,POS Location 527,"805 Moore Gardens Apt. 697, University of Calabar, Calabar",4.951927,8.328409
+528,POS Location 528,"12985 Patrick Glens, University of Calabar, Calabar",4.9501,8.327528
+529,POS Location 529,"42830 Kenneth Field, University of Calabar, Calabar",4.966381,8.327909
+530,POS Location 530,"5300 Blake Underpass Suite 204, University of Calabar, Calabar",4.97235,8.334632
+531,POS Location 531,"736 Marilyn Prairie, University of Calabar, Calabar",4.957531,8.338136
+532,POS Location 532,"62485 Christopher Crossing Suite 917, University of Calabar, Calabar",4.961858,8.338486
+533,POS Location 533,"3045 Jon Pine Apt. 077, University of Calabar, Calabar",4.948589,8.334425
+534,POS Location 534,"31009 Hunter Square Apt. 712, University of Calabar, Calabar",4.971774,8.34494
+535,POS Location 535,"1365 Jennifer Camp Apt. 222, University of Calabar, Calabar",4.95952,8.337678
+536,POS Location 536,"53743 Green Path Apt. 586, University of Calabar, Calabar",4.9525,8.335311
+537,POS Location 537,"665 Shaw Parks, University of Calabar, Calabar",4.965854,8.350345
+538,POS Location 538,"50553 Gomez Stream Apt. 881, University of Calabar, Calabar",4.96777,8.338894
+539,POS Location 539,"368 Amber Glen, University of Calabar, Calabar",4.95939,8.330937
+540,POS Location 540,"43928 Banks Extension, University of Calabar, Calabar",4.954104,8.333943
+541,POS Location 541,"24425 Peterson Route Apt. 961, University of Calabar, Calabar",4.959928,8.331644
+542,POS Location 542,"611 Ryan Squares Apt. 420, University of Calabar, Calabar",4.96012,8.333112
+543,POS Location 543,"418 Park Manor, University of Calabar, Calabar",4.971603,8.34307
+544,POS Location 544,"56096 Donna Way, University of Calabar, Calabar",4.964779,8.348463
+545,POS Location 545,"3605 Patrick Light Apt. 881, University of Calabar, Calabar",4.945584,8.354962
+546,POS Location 546,"6431 Candice Field Suite 511, University of Calabar, Calabar",4.963154,8.350142
+547,POS Location 547,"00762 Wang Field Apt. 239, University of Calabar, Calabar",4.961338,8.338464
+548,POS Location 548,"352 Diaz Passage, University of Calabar, Calabar",4.952965,8.328021
+549,POS Location 549,"25529 Stephanie Burgs, University of Calabar, Calabar",4.945426,8.326784
+550,POS Location 550,"24442 Nathan Manor Apt. 614, University of Calabar, Calabar",4.963635,8.342363
+551,POS Location 551,"5838 Jones Fall Suite 881, University of Calabar, Calabar",4.968749,8.348046
+552,POS Location 552,"78596 Peters Center, University of Calabar, Calabar",4.969776,8.350328
+553,POS Location 553,"961 Lisa Meadows Apt. 206, University of Calabar, Calabar",4.97272,8.352288
+554,POS Location 554,"3502 James Roads Apt. 653, University of Calabar, Calabar",4.962227,8.340367
+555,POS Location 555,"107 Gregory Parkway Suite 102, University of Calabar, Calabar",4.966909,8.353682
+556,POS Location 556,"9141 Alvarado Plain, University of Calabar, Calabar",4.964797,8.34038
+557,POS Location 557,"687 Jacqueline Land, University of Calabar, Calabar",4.954917,8.346559
+558,POS Location 558,"961 Hart Gardens, University of Calabar, Calabar",4.945054,8.334769
+559,POS Location 559,"5876 Johnson Centers, University of Calabar, Calabar",4.956004,8.325086
+560,POS Location 560,"35147 Hayes Falls Suite 487, University of Calabar, Calabar",4.947581,8.354212
+561,POS Location 561,"731 Zimmerman Squares, University of Calabar, Calabar",4.962936,8.33244
+562,POS Location 562,"06701 Selena Radial, University of Calabar, Calabar",4.958758,8.33792
+563,POS Location 563,"272 Tamara Ways Apt. 777, University of Calabar, Calabar",4.972651,8.333931
+564,POS Location 564,"978 Parsons Street, University of Calabar, Calabar",4.959079,8.351061
+565,POS Location 565,"0094 Davis Pines Apt. 543, University of Calabar, Calabar",4.966642,8.354707
+566,POS Location 566,"6039 Elliott Villages Suite 686, University of Calabar, Calabar",4.95873,8.332624
+567,POS Location 567,"706 Ryan Pass, University of Calabar, Calabar",4.948749,8.341762
+568,POS Location 568,"384 Kimberly Heights Suite 090, University of Calabar, Calabar",4.948968,8.351525
+569,POS Location 569,"8229 Price Route Suite 528, University of Calabar, Calabar",4.960206,8.348306
+570,POS Location 570,"466 Perkins Oval, University of Calabar, Calabar",4.963656,8.336649
+571,POS Location 571,"28132 William Bypass, University of Calabar, Calabar",4.956395,8.337195
+572,POS Location 572,"655 Zachary Trail Apt. 053, University of Calabar, Calabar",4.966454,8.352475
+573,POS Location 573,"77843 Nolan Vista Suite 708, University of Calabar, Calabar",4.945106,8.344084
+574,POS Location 574,"06556 Aguirre Circle, University of Calabar, Calabar",4.956529,8.349939
+575,POS Location 575,"7655 Young Island, University of Calabar, Calabar",4.961773,8.330367
+576,POS Location 576,"299 Hensley Vista, University of Calabar, Calabar",4.955527,8.338494
+577,POS Location 577,"3457 Graham Alley Suite 360, University of Calabar, Calabar",4.953495,8.327139
+578,POS Location 578,"760 Linda Shores Suite 196, University of Calabar, Calabar",4.947762,8.338958
+579,POS Location 579,"856 Mark Plaza, University of Calabar, Calabar",4.955845,8.334425
+580,POS Location 580,"55893 Webster Orchard, University of Calabar, Calabar",4.968941,8.34304
+581,POS Location 581,"508 Stephens Lights, University of Calabar, Calabar",4.954612,8.331659
+582,POS Location 582,"31317 Bill Crest Apt. 847, University of Calabar, Calabar",4.945957,8.329546
+583,POS Location 583,"432 Lee Flat, University of Calabar, Calabar",4.954471,8.328527
+584,POS Location 584,"350 Susan Cliff Apt. 610, University of Calabar, Calabar",4.964708,8.329516
+585,POS Location 585,"639 William Pike, University of Calabar, Calabar",4.945109,8.340602
+586,POS Location 586,"8491 Williams Expressway Suite 697, University of Calabar, Calabar",4.954645,8.327913
+587,POS Location 587,"708 Nicholson Village, University of Calabar, Calabar",4.968476,8.327429
+588,POS Location 588,"33321 Stephanie Harbors Suite 537, University of Calabar, Calabar",4.953197,8.354782
+589,POS Location 589,"739 Lori Center, University of Calabar, Calabar",4.949913,8.340021
+590,POS Location 590,"22863 Erika Points, University of Calabar, Calabar",4.972223,8.347304
+591,POS Location 591,"43037 Justin Radial, University of Calabar, Calabar",4.957879,8.332906
+592,POS Location 592,"510 Mclaughlin Prairie, University of Calabar, Calabar",4.946974,8.330825
+593,POS Location 593,"19252 Ayala Alley, University of Calabar, Calabar",4.954804,8.325567
+594,POS Location 594,"45440 Winters Square, University of Calabar, Calabar",4.960211,8.348325
+595,POS Location 595,"7119 Stanley Grove Suite 570, University of Calabar, Calabar",4.943882,8.332828
+596,POS Location 596,"0965 Nicole Ferry, University of Calabar, Calabar",4.950096,8.339698
+597,POS Location 597,"0665 Veronica Field Apt. 529, University of Calabar, Calabar",4.954383,8.347707
+598,POS Location 598,"804 Mcintosh Brooks, University of Calabar, Calabar",4.946889,8.346328
+599,POS Location 599,"36636 Kenneth Locks Apt. 659, University of Calabar, Calabar",4.962627,8.348259
+600,POS Location 600,"32378 Friedman Pines Suite 123, University of Calabar, Calabar",4.946862,8.35197
+601,POS Location 601,"9227 Farley Fall Suite 638, University of Calabar, Calabar",4.972988,8.344418
+602,POS Location 602,"0665 Day Mountains Suite 438, University of Calabar, Calabar",4.97286,8.343485
+603,POS Location 603,"5596 David Mountain Apt. 614, University of Calabar, Calabar",4.946853,8.347201
+604,POS Location 604,"68377 Mary Park Apt. 895, University of Calabar, Calabar",4.952993,8.354725
+605,POS Location 605,"837 Dominguez Ports Suite 033, University of Calabar, Calabar",4.948728,8.344723
+606,POS Location 606,"26808 Mary Row, University of Calabar, Calabar",4.95167,8.34974
+607,POS Location 607,"980 Hall Trail, University of Calabar, Calabar",4.965276,8.346357
+608,POS Location 608,"6309 Manuel Forks Suite 595, University of Calabar, Calabar",4.956827,8.332216
+609,POS Location 609,"681 Kirk Road Apt. 528, University of Calabar, Calabar",4.966784,8.333867
+610,POS Location 610,"4384 Monica Motorway Suite 044, University of Calabar, Calabar",4.963656,8.336568
+611,POS Location 611,"8223 Wright Forks Apt. 540, University of Calabar, Calabar",4.959219,8.348144
+612,POS Location 612,"5195 Rogers Common, University of Calabar, Calabar",4.970924,8.334551
+613,POS Location 613,"802 Brent Knolls, University of Calabar, Calabar",4.965276,8.337711
+614,POS Location 614,"441 Tara Motorway, University of Calabar, Calabar",4.962849,8.346879
+615,POS Location 615,"130 Bailey Circle, University of Calabar, Calabar",4.944223,8.351186
+616,POS Location 616,"757 Robert Oval Suite 200, University of Calabar, Calabar",4.965286,8.332738
+617,POS Location 617,"172 Thompson Path, University of Calabar, Calabar",4.946509,8.34136
+618,POS Location 618,"6485 Heidi Parkways, University of Calabar, Calabar",4.943621,8.330082
+619,POS Location 619,"928 Price Port Suite 303, University of Calabar, Calabar",4.9642,8.333293
+620,POS Location 620,"946 Michael Freeway, University of Calabar, Calabar",4.949345,8.352569
+621,POS Location 621,"93659 Howard Turnpike Suite 417, University of Calabar, Calabar",4.949006,8.326034
+622,POS Location 622,"423 Flores View, University of Calabar, Calabar",4.96642,8.332964
+623,POS Location 623,"55145 Robert Vista Suite 346, University of Calabar, Calabar",4.965807,8.337433
+624,POS Location 624,"625 Callahan View, University of Calabar, Calabar",4.947333,8.325144
+625,POS Location 625,"30837 Dalton Wall, University of Calabar, Calabar",4.972301,8.334838
+626,POS Location 626,"58328 Brandon Lights, University of Calabar, Calabar",4.970936,8.330514
+627,POS Location 627,"5318 Jennifer Loaf Suite 399, University of Calabar, Calabar",4.956019,8.351692
+628,POS Location 628,"2819 Robertson Common Suite 165, University of Calabar, Calabar",4.960491,8.352663
+629,POS Location 629,"0372 Reynolds Fall Apt. 555, University of Calabar, Calabar",4.945494,8.33455
+630,POS Location 630,"7147 Jimenez Mountains Apt. 711, University of Calabar, Calabar",4.967416,8.330245
+631,POS Location 631,"046 Hudson Orchard Suite 447, University of Calabar, Calabar",4.972756,8.339081
+632,POS Location 632,"886 Adams Parkway Apt. 533, University of Calabar, Calabar",4.944657,8.333868
+633,POS Location 633,"4604 Craig Path Apt. 688, University of Calabar, Calabar",4.956814,8.333095
+634,POS Location 634,"2067 Hodges Lodge, University of Calabar, Calabar",4.959553,8.344625
+635,POS Location 635,"1808 Gould Springs, University of Calabar, Calabar",4.972287,8.346096
+636,POS Location 636,"7324 Ayers Hollow Suite 608, University of Calabar, Calabar",4.952566,8.329664
+637,POS Location 637,"70124 Collier Lights Apt. 264, University of Calabar, Calabar",4.965433,8.325415
+638,POS Location 638,"3590 Jessica Divide Apt. 071, University of Calabar, Calabar",4.970062,8.342791
+639,POS Location 639,"9479 Suzanne Lake Apt. 241, University of Calabar, Calabar",4.964208,8.326038
+640,POS Location 640,"3451 Sarah Union, University of Calabar, Calabar",4.967115,8.347625
+641,POS Location 641,"08946 Cochran Valley Apt. 491, University of Calabar, Calabar",4.97118,8.34737
+642,POS Location 642,"5128 Dawn Lock Suite 850, University of Calabar, Calabar",4.944341,8.330773
+643,POS Location 643,"8209 Charlotte Tunnel Suite 485, University of Calabar, Calabar",4.958968,8.330195
+644,POS Location 644,"5271 Henson Motorway, University of Calabar, Calabar",4.966502,8.351633
+645,POS Location 645,"566 Smith Village Suite 771, University of Calabar, Calabar",4.95577,8.344485
+646,POS Location 646,"76470 Smith Terrace, University of Calabar, Calabar",4.947951,8.354983
+647,POS Location 647,"679 Rebecca Pass, University of Calabar, Calabar",4.968449,8.352509
+648,POS Location 648,"9530 Beverly Stravenue, University of Calabar, Calabar",4.966752,8.327777
+649,POS Location 649,"596 Martin Haven Apt. 196, University of Calabar, Calabar",4.949458,8.333256
+650,POS Location 650,"87610 Brianna Alley, University of Calabar, Calabar",4.953734,8.338389
+651,POS Location 651,"415 Cindy Ports Suite 670, University of Calabar, Calabar",4.948803,8.325185
+652,POS Location 652,"94962 Thomas Field Suite 959, University of Calabar, Calabar",4.972542,8.328274
+653,POS Location 653,"32798 Jordan Mews, University of Calabar, Calabar",4.943244,8.338448
+654,POS Location 654,"689 Martinez Burg, University of Calabar, Calabar",4.956247,8.326491
+655,POS Location 655,"1428 Baker Road Suite 474, University of Calabar, Calabar",4.96392,8.335183
+656,POS Location 656,"2925 Green Turnpike, University of Calabar, Calabar",4.967888,8.353418
+657,POS Location 657,"081 Griffin Walk, University of Calabar, Calabar",4.960398,8.340638
+658,POS Location 658,"494 Alexis Station, University of Calabar, Calabar",4.968576,8.330361
+659,POS Location 659,"6403 Vincent Pike Apt. 817, University of Calabar, Calabar",4.971721,8.327653
+660,POS Location 660,"414 Michelle Mill, University of Calabar, Calabar",4.955466,8.333328
+661,POS Location 661,"9837 Hendrix Corner, University of Calabar, Calabar",4.954755,8.332453
+662,POS Location 662,"7324 Jason Mills, University of Calabar, Calabar",4.967616,8.330223
+663,POS Location 663,"173 Douglas Port, University of Calabar, Calabar",4.970584,8.344954
+664,POS Location 664,"63741 Matthew Views, University of Calabar, Calabar",4.945455,8.334156
+665,POS Location 665,"38197 Anderson Squares Apt. 342, University of Calabar, Calabar",4.966096,8.346924
+666,POS Location 666,"735 Carolyn Unions Apt. 607, University of Calabar, Calabar",4.951189,8.34033
+667,POS Location 667,"74184 Matthew Crest Apt. 179, University of Calabar, Calabar",4.958035,8.334435
+668,POS Location 668,"4304 Mason Neck Suite 531, University of Calabar, Calabar",4.947626,8.341611
+669,POS Location 669,"6490 Justin Rapid, University of Calabar, Calabar",4.943568,8.347433
+670,POS Location 670,"981 Susan Rapid Apt. 265, University of Calabar, Calabar",4.950139,8.346419
+671,POS Location 671,"925 Mcclure Highway Suite 211, University of Calabar, Calabar",4.943465,8.334447
+672,POS Location 672,"190 Emily Crest Suite 727, University of Calabar, Calabar",4.967353,8.334799
+673,POS Location 673,"73633 James Parkways Suite 189, University of Calabar, Calabar",4.959054,8.350526
+674,POS Location 674,"6075 Scott Road Apt. 434, University of Calabar, Calabar",4.96089,8.345239
+675,POS Location 675,"7462 Molina Manors Apt. 859, University of Calabar, Calabar",4.944339,8.349928
+676,POS Location 676,"4136 Robinson Viaduct Apt. 145, University of Calabar, Calabar",4.968544,8.338348
+677,POS Location 677,"116 Annette Terrace Apt. 550, University of Calabar, Calabar",4.951689,8.332589
+678,POS Location 678,"35983 Burgess Parks, University of Calabar, Calabar",4.968452,8.349967
+679,POS Location 679,"142 Johnson Square Apt. 514, University of Calabar, Calabar",4.945159,8.336994
+680,POS Location 680,"5188 Le Village, University of Calabar, Calabar",4.945805,8.338443
+681,POS Location 681,"263 White Glens Apt. 782, University of Calabar, Calabar",4.961964,8.346672
+682,POS Location 682,"6815 Bruce Knolls, University of Calabar, Calabar",4.95666,8.347015
+683,POS Location 683,"100 Sherry Spring Apt. 352, University of Calabar, Calabar",4.947732,8.341647
+684,POS Location 684,"47092 Martinez River, University of Calabar, Calabar",4.957858,8.329621
+685,POS Location 685,"6299 Clark Causeway Apt. 603, University of Calabar, Calabar",4.945109,8.340064
+686,POS Location 686,"8134 Kyle Plain, University of Calabar, Calabar",4.949478,8.33257
+687,POS Location 687,"884 Mercedes Parks, University of Calabar, Calabar",4.972215,8.349005
+688,POS Location 688,"067 Hanson Dale, University of Calabar, Calabar",4.95072,8.339766
+689,POS Location 689,"300 Daniel Shoals Apt. 604, University of Calabar, Calabar",4.962899,8.329311
+690,POS Location 690,"34752 Steven Lodge, University of Calabar, Calabar",4.951729,8.328102
+691,POS Location 691,"978 Peter Fords Suite 518, University of Calabar, Calabar",4.957617,8.336579
+692,POS Location 692,"96330 Mills Estate, University of Calabar, Calabar",4.956802,8.328854
+693,POS Location 693,"35967 Ian Hill, University of Calabar, Calabar",4.956334,8.3457
+694,POS Location 694,"176 James Trail Apt. 425, University of Calabar, Calabar",4.960987,8.333557
+695,POS Location 695,"0383 Edwards Station, University of Calabar, Calabar",4.965826,8.335441
+696,POS Location 696,"090 Christensen Court, University of Calabar, Calabar",4.945337,8.349331
+697,POS Location 697,"2726 James Squares, University of Calabar, Calabar",4.947965,8.339536
+698,POS Location 698,"123 Monica View Suite 006, University of Calabar, Calabar",4.960373,8.342937
+699,POS Location 699,"3770 Gibson Parkway Apt. 264, University of Calabar, Calabar",4.945739,8.351003
+700,POS Location 700,"3953 Christina Shore Suite 269, University of Calabar, Calabar",4.970921,8.332679
+701,POS Location 701,"65679 Zamora Glens, University of Calabar, Calabar",4.945111,8.341054
+702,POS Location 702,"60094 Todd Light Suite 164, University of Calabar, Calabar",4.949961,8.330823
+703,POS Location 703,"47810 Sabrina Forest, University of Calabar, Calabar",4.950377,8.334711
+704,POS Location 704,"7554 Karen Lane Apt. 529, University of Calabar, Calabar",4.94429,8.330133
+705,POS Location 705,"2860 Edwards Manor, University of Calabar, Calabar",4.960353,8.334825
+706,POS Location 706,"407 Amy Ranch, University of Calabar, Calabar",4.963765,8.348262
+707,POS Location 707,"9599 Schwartz Skyway Suite 018, University of Calabar, Calabar",4.94885,8.344968
+708,POS Location 708,"2113 Loretta Harbor Apt. 406, University of Calabar, Calabar",4.943388,8.336486
+709,POS Location 709,"4564 Stokes Radial Suite 452, University of Calabar, Calabar",4.970627,8.325191
+710,POS Location 710,"948 Melissa Falls, University of Calabar, Calabar",4.965615,8.329288
+711,POS Location 711,"45573 Stephens Spur Apt. 062, University of Calabar, Calabar",4.960076,8.348129
+712,POS Location 712,"707 Smith Route, University of Calabar, Calabar",4.950508,8.325248
+713,POS Location 713,"5156 Gentry Square, University of Calabar, Calabar",4.951496,8.348141
+714,POS Location 714,"790 Mark Rest, University of Calabar, Calabar",4.960438,8.336228
+715,POS Location 715,"167 Kevin Key Suite 287, University of Calabar, Calabar",4.955438,8.346339
+716,POS Location 716,"69334 Hall Stream, University of Calabar, Calabar",4.961831,8.346654
+717,POS Location 717,"5988 Roger Wall Apt. 059, University of Calabar, Calabar",4.95443,8.329099
+718,POS Location 718,"44019 Ryan Station Suite 676, University of Calabar, Calabar",4.94522,8.345022
+719,POS Location 719,"017 Eric Creek Suite 180, University of Calabar, Calabar",4.967603,8.330498
+720,POS Location 720,"81813 Keith Mews, University of Calabar, Calabar",4.953622,8.344527
+721,POS Location 721,"481 Gray Junction Suite 984, University of Calabar, Calabar",4.948833,8.338269
+722,POS Location 722,"534 Rebecca Mountains Suite 810, University of Calabar, Calabar",4.966094,8.332076
+723,POS Location 723,"723 Cervantes Causeway, University of Calabar, Calabar",4.969763,8.325226
+724,POS Location 724,"79772 Christy Grove, University of Calabar, Calabar",4.948446,8.340285
+725,POS Location 725,"30219 Reynolds Ports, University of Calabar, Calabar",4.955149,8.329262
+726,POS Location 726,"60607 Smith Land, University of Calabar, Calabar",4.948469,8.344355
+727,POS Location 727,"613 Ryan Junctions Suite 495, University of Calabar, Calabar",4.964883,8.344172
+728,POS Location 728,"652 Velazquez Ways Apt. 275, University of Calabar, Calabar",4.953103,8.346742
+729,POS Location 729,"2788 Anne Shoal, University of Calabar, Calabar",4.97294,8.334329
+730,POS Location 730,"838 Beth Crest Suite 597, University of Calabar, Calabar",4.948659,8.337028
+731,POS Location 731,"39850 Johnson Wall Suite 835, University of Calabar, Calabar",4.95626,8.339862
+732,POS Location 732,"6378 Rebecca Well, University of Calabar, Calabar",4.9643,8.345302
+733,POS Location 733,"8117 Carlson Fort Suite 790, University of Calabar, Calabar",4.958485,8.349538
+734,POS Location 734,"255 Nicole Plains Apt. 516, University of Calabar, Calabar",4.952767,8.349916
+735,POS Location 735,"50719 Gabriella Grove, University of Calabar, Calabar",4.972349,8.333081
+736,POS Location 736,"542 Gutierrez Island Apt. 997, University of Calabar, Calabar",4.945537,8.329063
+737,POS Location 737,"858 Robinson Corner, University of Calabar, Calabar",4.969419,8.339323
+738,POS Location 738,"8779 Jeremy Isle, University of Calabar, Calabar",4.952895,8.347362
+739,POS Location 739,"45629 Scott Cliffs, University of Calabar, Calabar",4.948926,8.338866
+740,POS Location 740,"2580 Garcia Overpass, University of Calabar, Calabar",4.951893,8.329896
+741,POS Location 741,"291 Morris Loop, University of Calabar, Calabar",4.943212,8.347886
+742,POS Location 742,"5249 Sims Prairie Apt. 520, University of Calabar, Calabar",4.956785,8.345964
+743,POS Location 743,"843 Savannah Parkways, University of Calabar, Calabar",4.969405,8.352009
+744,POS Location 744,"3027 Stephanie Inlet, University of Calabar, Calabar",4.953295,8.330971
+745,POS Location 745,"07067 Marsh Walk, University of Calabar, Calabar",4.966123,8.331796
+746,POS Location 746,"10232 Hernandez Spur Suite 476, University of Calabar, Calabar",4.950907,8.33544
+747,POS Location 747,"356 Nelson Manors Suite 640, University of Calabar, Calabar",4.950679,8.337945
+748,POS Location 748,"913 Rodriguez Keys Apt. 897, University of Calabar, Calabar",4.948736,8.345134
+749,POS Location 749,"33651 Burns Flats, University of Calabar, Calabar",4.945055,8.346541
+750,POS Location 750,"1327 Davis Manor, University of Calabar, Calabar",4.967455,8.343629
+751,POS Location 751,"61753 Timothy Path Suite 909, University of Calabar, Calabar",4.972648,8.346192
+752,POS Location 752,"72954 Jacob Skyway, University of Calabar, Calabar",4.953618,8.345466
+753,POS Location 753,"021 Andersen Vista, University of Calabar, Calabar",4.947577,8.331352
+754,POS Location 754,"684 Terri Lake Apt. 707, University of Calabar, Calabar",4.956077,8.349948
+755,POS Location 755,"19841 Green Pass, University of Calabar, Calabar",4.944485,8.329066
+756,POS Location 756,"107 Peters Mountains Suite 241, University of Calabar, Calabar",4.959719,8.347673
+757,POS Location 757,"242 Pope Wall Apt. 247, University of Calabar, Calabar",4.972026,8.354083
+758,POS Location 758,"5290 Michael Crest, University of Calabar, Calabar",4.972986,8.343248
+759,POS Location 759,"30254 Christopher Expressway Apt. 637, University of Calabar, Calabar",4.969198,8.353994
+760,POS Location 760,"0152 Julie Crest, University of Calabar, Calabar",4.965506,8.348565
+761,POS Location 761,"453 Ellis Crossing, University of Calabar, Calabar",4.943171,8.346069
+762,POS Location 762,"15132 Jessica Mills, University of Calabar, Calabar",4.950596,8.339403
+763,POS Location 763,"0818 Courtney Tunnel Suite 672, University of Calabar, Calabar",4.965733,8.337558
+764,POS Location 764,"55983 Chavez Springs, University of Calabar, Calabar",4.957637,8.346314
+765,POS Location 765,"854 Vanessa Ports, University of Calabar, Calabar",4.964542,8.332684
+766,POS Location 766,"993 Gutierrez Flat Suite 281, University of Calabar, Calabar",4.953992,8.346951
+767,POS Location 767,"6228 Matthew Harbors, University of Calabar, Calabar",4.964991,8.334661
+768,POS Location 768,"592 Valerie Port Apt. 229, University of Calabar, Calabar",4.946818,8.346674
+769,POS Location 769,"9847 Megan Garden, University of Calabar, Calabar",4.95381,8.349376
+770,POS Location 770,"5766 Justin Valley Apt. 295, University of Calabar, Calabar",4.972068,8.333273
+771,POS Location 771,"971 Rebecca Gardens Apt. 502, University of Calabar, Calabar",4.960793,8.333156
+772,POS Location 772,"541 Johnson Causeway, University of Calabar, Calabar",4.962555,8.332623
+773,POS Location 773,"482 Russell Orchard, University of Calabar, Calabar",4.953123,8.352609
+774,POS Location 774,"0414 Connie Light, University of Calabar, Calabar",4.96167,8.337591
+775,POS Location 775,"0232 Lewis Brooks, University of Calabar, Calabar",4.96493,8.354934
+776,POS Location 776,"67254 Phillip Prairie Suite 024, University of Calabar, Calabar",4.950786,8.346305
+777,POS Location 777,"779 Wright Walks, University of Calabar, Calabar",4.961944,8.328423
+778,POS Location 778,"43393 Warren Plain Apt. 898, University of Calabar, Calabar",4.951659,8.342801
+779,POS Location 779,"8018 Taylor Fort Suite 016, University of Calabar, Calabar",4.95472,8.335997
+780,POS Location 780,"5860 Fowler Pike, University of Calabar, Calabar",4.966861,8.332902
+781,POS Location 781,"24627 Rojas Cliff, University of Calabar, Calabar",4.968891,8.33863
+782,POS Location 782,"947 Cook Squares, University of Calabar, Calabar",4.962499,8.343529
+783,POS Location 783,"8387 Taylor Rapid Apt. 078, University of Calabar, Calabar",4.950533,8.349504
+784,POS Location 784,"126 Hughes Forest, University of Calabar, Calabar",4.964351,8.333204
+785,POS Location 785,"0889 Jonathon Hollow Suite 695, University of Calabar, Calabar",4.951157,8.325975
+786,POS Location 786,"1435 Courtney Track, University of Calabar, Calabar",4.945473,8.336043
+787,POS Location 787,"3897 Foster Parks, University of Calabar, Calabar",4.952525,8.328215
+788,POS Location 788,"55347 Mary Harbors, University of Calabar, Calabar",4.963409,8.329188
+789,POS Location 789,"49262 Alexis Greens Apt. 786, University of Calabar, Calabar",4.967383,8.352298
+790,POS Location 790,"9994 Case Bridge Suite 105, University of Calabar, Calabar",4.972613,8.3326
+791,POS Location 791,"981 Theresa Plaza Suite 448, University of Calabar, Calabar",4.96412,8.328226
+792,POS Location 792,"04052 Hill Ridges, University of Calabar, Calabar",4.953479,8.351126
+793,POS Location 793,"77783 Evans Unions Apt. 444, University of Calabar, Calabar",4.96778,8.332
+794,POS Location 794,"52960 Perez Rue, University of Calabar, Calabar",4.949221,8.325818
+795,POS Location 795,"4649 Tina Freeway, University of Calabar, Calabar",4.947801,8.326726
+796,POS Location 796,"108 Julie Ramp, University of Calabar, Calabar",4.965576,8.340986
+797,POS Location 797,"4620 Keith Crossing, University of Calabar, Calabar",4.953543,8.331512
+798,POS Location 798,"6959 Davis Skyway, University of Calabar, Calabar",4.954837,8.354188
+799,POS Location 799,"49112 Willie Turnpike, University of Calabar, Calabar",4.968597,8.347593
+800,POS Location 800,"767 Anthony Inlet, University of Calabar, Calabar",4.964277,8.351145
+801,POS Location 801,"36035 Patricia Greens, University of Calabar, Calabar",4.949295,8.327181
+802,POS Location 802,"858 Vaughan Ports, University of Calabar, Calabar",4.967577,8.342395
+803,POS Location 803,"3019 Heather Rapid Apt. 014, University of Calabar, Calabar",4.946452,8.333743
+804,POS Location 804,"100 Clark Meadows Suite 181, University of Calabar, Calabar",4.966882,8.353534
+805,POS Location 805,"62660 Tina Fall, University of Calabar, Calabar",4.970738,8.337298
+806,POS Location 806,"491 James Mountain Suite 783, University of Calabar, Calabar",4.970893,8.328767
+807,POS Location 807,"03606 Howard Greens Apt. 965, University of Calabar, Calabar",4.962202,8.332536
+808,POS Location 808,"7823 Diana Road Suite 334, University of Calabar, Calabar",4.948349,8.350346
+809,POS Location 809,"823 Mark Canyon, University of Calabar, Calabar",4.948527,8.34698
+810,POS Location 810,"55574 Rhonda Mission Suite 472, University of Calabar, Calabar",4.951677,8.341907
+811,POS Location 811,"782 Robert Island Apt. 168, University of Calabar, Calabar",4.966233,8.332504
+812,POS Location 812,"606 Donna Trafficway Suite 792, University of Calabar, Calabar",4.971847,8.338353
+813,POS Location 813,"40907 Flores Crest, University of Calabar, Calabar",4.957427,8.340821
+814,POS Location 814,"4361 Green Corners, University of Calabar, Calabar",4.94507,8.335707
+815,POS Location 815,"98390 Orozco Flat, University of Calabar, Calabar",4.964928,8.336492
+816,POS Location 816,"679 Linda Inlet Apt. 308, University of Calabar, Calabar",4.954081,8.330364
+817,POS Location 817,"7363 Steven Cove, University of Calabar, Calabar",4.944583,8.34461
+818,POS Location 818,"10156 Maxwell Junction Apt. 025, University of Calabar, Calabar",4.957629,8.327984
+819,POS Location 819,"883 Carol Viaduct, University of Calabar, Calabar",4.962907,8.328142
+820,POS Location 820,"92900 Michael Rest, University of Calabar, Calabar",4.96867,8.33734
+821,POS Location 821,"4263 Walls Burgs, University of Calabar, Calabar",4.963348,8.339767
+822,POS Location 822,"74553 Andrew Springs Apt. 725, University of Calabar, Calabar",4.943212,8.348114
+823,POS Location 823,"399 Perez Isle, University of Calabar, Calabar",4.970702,8.331423
+824,POS Location 824,"5590 Jeremy Ways, University of Calabar, Calabar",4.963545,8.352318
+825,POS Location 825,"3080 Anna Curve Apt. 279, University of Calabar, Calabar",4.953725,8.346252
+826,POS Location 826,"0502 Mcdonald Inlet Apt. 104, University of Calabar, Calabar",4.9545,8.327803
+827,POS Location 827,"547 Davis Place, University of Calabar, Calabar",4.957196,8.340154
+828,POS Location 828,"951 Warren Crossing, University of Calabar, Calabar",4.957803,8.331745
+829,POS Location 829,"0803 Victoria Ports, University of Calabar, Calabar",4.966329,8.353521
+830,POS Location 830,"812 Montgomery Street Suite 448, University of Calabar, Calabar",4.965966,8.333496
+831,POS Location 831,"026 Horn Greens Suite 061, University of Calabar, Calabar",4.952533,8.347694
+832,POS Location 832,"4142 William Street, University of Calabar, Calabar",4.956604,8.333229
+833,POS Location 833,"82218 Teresa Harbors Suite 226, University of Calabar, Calabar",4.972124,8.347084
+834,POS Location 834,"48986 Hatfield Estate Apt. 916, University of Calabar, Calabar",4.943263,8.331277
+835,POS Location 835,"80631 Norman Flat Suite 760, University of Calabar, Calabar",4.9725,8.344374
+836,POS Location 836,"572 Karla Ports, University of Calabar, Calabar",4.96604,8.328699
+837,POS Location 837,"8507 Martinez Ridge, University of Calabar, Calabar",4.954836,8.351098
+838,POS Location 838,"595 Harris Green, University of Calabar, Calabar",4.96564,8.335646
+839,POS Location 839,"72049 Herrera Dale Suite 773, University of Calabar, Calabar",4.945659,8.348218
+840,POS Location 840,"2925 Whitney Crossroad, University of Calabar, Calabar",4.95644,8.327942
+841,POS Location 841,"142 Buck Curve Apt. 294, University of Calabar, Calabar",4.956295,8.330415
+842,POS Location 842,"39679 Brown View, University of Calabar, Calabar",4.956577,8.337893
+843,POS Location 843,"056 Jeremy Mission, University of Calabar, Calabar",4.949599,8.330854
+844,POS Location 844,"3949 Alexander Meadows, University of Calabar, Calabar",4.953416,8.326282
+845,POS Location 845,"300 Torres Run Apt. 989, University of Calabar, Calabar",4.965623,8.341598
+846,POS Location 846,"9306 Felicia Fall, University of Calabar, Calabar",4.955049,8.337977
+847,POS Location 847,"74126 Gabriela Route, University of Calabar, Calabar",4.956056,8.35179
+848,POS Location 848,"73315 David Ways Suite 279, University of Calabar, Calabar",4.972708,8.354275
+849,POS Location 849,"495 Allen Terrace, University of Calabar, Calabar",4.966096,8.331334
+850,POS Location 850,"041 Lane Springs, University of Calabar, Calabar",4.953948,8.343223
+851,POS Location 851,"13983 Heather Corners Suite 057, University of Calabar, Calabar",4.959803,8.325358
+852,POS Location 852,"81759 Mcbride Junctions Apt. 999, University of Calabar, Calabar",4.959692,8.344637
+853,POS Location 853,"905 Howard Forest Apt. 196, University of Calabar, Calabar",4.964212,8.347124
+854,POS Location 854,"751 Daniel Union Suite 564, University of Calabar, Calabar",4.954787,8.328369
+855,POS Location 855,"825 Emily Hills Apt. 564, University of Calabar, Calabar",4.970943,8.346716
+856,POS Location 856,"6088 Christopher Gardens, University of Calabar, Calabar",4.949659,8.348098
+857,POS Location 857,"9248 Kirk Islands Apt. 846, University of Calabar, Calabar",4.958006,8.331478
+858,POS Location 858,"6098 Webster Ferry, University of Calabar, Calabar",4.955171,8.350092
+859,POS Location 859,"5804 Cohen Lodge, University of Calabar, Calabar",4.945634,8.350329
+860,POS Location 860,"72589 Reyes Harbors, University of Calabar, Calabar",4.950823,8.328598
+861,POS Location 861,"20514 Bradford Stream Apt. 536, University of Calabar, Calabar",4.958547,8.350615
+862,POS Location 862,"9145 Jones Circle, University of Calabar, Calabar",4.967628,8.342069
+863,POS Location 863,"5597 Jeffrey Centers Suite 554, University of Calabar, Calabar",4.970364,8.335508
+864,POS Location 864,"537 Sherman Stream Suite 467, University of Calabar, Calabar",4.967907,8.343878
+865,POS Location 865,"3421 Smith Mountains, University of Calabar, Calabar",4.946912,8.344563
+866,POS Location 866,"99512 Karen Turnpike, University of Calabar, Calabar",4.957098,8.327655
+867,POS Location 867,"5593 Kristina Shoals Suite 808, University of Calabar, Calabar",4.949819,8.344723
+868,POS Location 868,"3725 Perez Lodge Apt. 236, University of Calabar, Calabar",4.972864,8.343191
+869,POS Location 869,"98048 Guerra Cliff, University of Calabar, Calabar",4.945087,8.330601
+870,POS Location 870,"850 Ryan Bypass Apt. 671, University of Calabar, Calabar",4.962065,8.342882
+871,POS Location 871,"6774 Jesse Green, University of Calabar, Calabar",4.956476,8.325592
+872,POS Location 872,"190 Kayla Trafficway, University of Calabar, Calabar",4.956491,8.341536
+873,POS Location 873,"919 Louis Creek Apt. 356, University of Calabar, Calabar",4.96735,8.339135
+874,POS Location 874,"59677 Maria Loop Apt. 613, University of Calabar, Calabar",4.961805,8.352976
+875,POS Location 875,"0270 Klein Villages Apt. 610, University of Calabar, Calabar",4.952004,8.349488
+876,POS Location 876,"3925 Martin Harbor, University of Calabar, Calabar",4.970398,8.332615
+877,POS Location 877,"27478 John Mews Apt. 134, University of Calabar, Calabar",4.956967,8.33869
+878,POS Location 878,"696 Clark Gardens, University of Calabar, Calabar",4.950867,8.354656
+879,POS Location 879,"7882 Stewart Harbors Apt. 419, University of Calabar, Calabar",4.950492,8.334595
+880,POS Location 880,"5087 Butler Inlet Suite 147, University of Calabar, Calabar",4.949926,8.328242
+881,POS Location 881,"3708 Gonzales Mount Apt. 962, University of Calabar, Calabar",4.964774,8.332011
+882,POS Location 882,"1137 Bauer Flat Apt. 544, University of Calabar, Calabar",4.950628,8.335846
+883,POS Location 883,"806 Robert Stravenue Apt. 450, University of Calabar, Calabar",4.948147,8.353116
+884,POS Location 884,"3606 Galvan Pine Suite 750, University of Calabar, Calabar",4.962755,8.336672
+885,POS Location 885,"325 Dudley Route Suite 215, University of Calabar, Calabar",4.945911,8.337147
+886,POS Location 886,"690 Neal Forest Apt. 496, University of Calabar, Calabar",4.962572,8.334825
+887,POS Location 887,"39153 Debra Flats Suite 402, University of Calabar, Calabar",4.944265,8.34125
+888,POS Location 888,"9037 Thomas Neck Apt. 933, University of Calabar, Calabar",4.968684,8.339724
+889,POS Location 889,"9788 Kenneth Fields Apt. 994, University of Calabar, Calabar",4.968918,8.345387
+890,POS Location 890,"670 Miller Cliff Suite 972, University of Calabar, Calabar",4.959931,8.344476
+891,POS Location 891,"89548 Barbara Stream Apt. 280, University of Calabar, Calabar",4.949552,8.333036
+892,POS Location 892,"329 Christensen Greens, University of Calabar, Calabar",4.969662,8.350565
+893,POS Location 893,"821 Kimberly Lakes, University of Calabar, Calabar",4.947214,8.3339
+894,POS Location 894,"9910 Young Lock, University of Calabar, Calabar",4.968943,8.347138
+895,POS Location 895,"31530 Hughes Passage Suite 348, University of Calabar, Calabar",4.95264,8.326218
+896,POS Location 896,"5505 Carroll Manor, University of Calabar, Calabar",4.966302,8.347015
+897,POS Location 897,"91817 Nichols Villages Suite 482, University of Calabar, Calabar",4.947171,8.33265
+898,POS Location 898,"797 Kimberly Loop Apt. 294, University of Calabar, Calabar",4.961044,8.331965
+899,POS Location 899,"0847 Rebecca Viaduct Suite 424, University of Calabar, Calabar",4.94647,8.33778
+900,POS Location 900,"9600 Mccarthy Circles Suite 160, University of Calabar, Calabar",4.953856,8.354547
+901,POS Location 901,"63370 Caldwell Vista, University of Calabar, Calabar",4.950219,8.335838
+902,POS Location 902,"9683 Casey Glen, University of Calabar, Calabar",4.96413,8.348116
+903,POS Location 903,"911 Frank Mountains, University of Calabar, Calabar",4.954417,8.325683
+904,POS Location 904,"004 Smith Extension, University of Calabar, Calabar",4.965087,8.353352
+905,POS Location 905,"299 Williams Parks, University of Calabar, Calabar",4.957273,8.347049
+906,POS Location 906,"890 Barnes Spur Suite 211, University of Calabar, Calabar",4.965436,8.329333
+907,POS Location 907,"76720 Andrew Ville, University of Calabar, Calabar",4.946119,8.335299
+908,POS Location 908,"40862 Frank Meadows, University of Calabar, Calabar",4.946157,8.333039
+909,POS Location 909,"996 Watson Mount, University of Calabar, Calabar",4.969243,8.330711
+910,POS Location 910,"9132 Hernandez Center Apt. 211, University of Calabar, Calabar",4.956155,8.351612
+911,POS Location 911,"0499 Miller Islands, University of Calabar, Calabar",4.964963,8.342904
+912,POS Location 912,"376 Eaton Viaduct Suite 248, University of Calabar, Calabar",4.957125,8.34646
+913,POS Location 913,"084 Knapp Ferry Suite 984, University of Calabar, Calabar",4.955648,8.335658
+914,POS Location 914,"94848 Jeanne Drive, University of Calabar, Calabar",4.96718,8.33337
+915,POS Location 915,"353 Fitzgerald Island Suite 741, University of Calabar, Calabar",4.953304,8.33205
+916,POS Location 916,"3229 Martin Gardens Apt. 024, University of Calabar, Calabar",4.947434,8.347655
+917,POS Location 917,"51439 Scott Glen, University of Calabar, Calabar",4.948692,8.339126
+918,POS Location 918,"90666 Lopez Brook, University of Calabar, Calabar",4.955009,8.329478
+919,POS Location 919,"9273 Boone Plaza Suite 783, University of Calabar, Calabar",4.953137,8.334937
+920,POS Location 920,"27601 Lisa Station Apt. 753, University of Calabar, Calabar",4.957316,8.348617
+921,POS Location 921,"1375 Gallegos Knolls Suite 871, University of Calabar, Calabar",4.94464,8.352227
+922,POS Location 922,"228 Jacob Canyon, University of Calabar, Calabar",4.952758,8.330397
+923,POS Location 923,"7361 Doris Green Apt. 358, University of Calabar, Calabar",4.958011,8.335024
+924,POS Location 924,"515 Anthony Curve Suite 542, University of Calabar, Calabar",4.949511,8.341985
+925,POS Location 925,"375 Herman Forges, University of Calabar, Calabar",4.962512,8.327033
+926,POS Location 926,"654 Michelle Plaza, University of Calabar, Calabar",4.944578,8.343732
+927,POS Location 927,"374 Meadows Inlet Apt. 721, University of Calabar, Calabar",4.951063,8.343431
+928,POS Location 928,"94464 Boyd Summit, University of Calabar, Calabar",4.958034,8.352119
+929,POS Location 929,"69355 King Crossing, University of Calabar, Calabar",4.963915,8.335697
+930,POS Location 930,"666 Oliver Lodge Apt. 828, University of Calabar, Calabar",4.955316,8.329528
+931,POS Location 931,"854 Cochran Courts, University of Calabar, Calabar",4.971953,8.337775
+932,POS Location 932,"8682 Adrian Canyon, University of Calabar, Calabar",4.962639,8.336616
+933,POS Location 933,"568 Rasmussen Mount, University of Calabar, Calabar",4.959175,8.340817
+934,POS Location 934,"53600 Kennedy Rapids Apt. 135, University of Calabar, Calabar",4.9561,8.330235
+935,POS Location 935,"830 Brian Brooks Suite 811, University of Calabar, Calabar",4.955214,8.326541
+936,POS Location 936,"276 Jensen Fork Apt. 374, University of Calabar, Calabar",4.9497,8.329102
+937,POS Location 937,"371 Omar Motorway, University of Calabar, Calabar",4.963164,8.354636
+938,POS Location 938,"02111 Erin Spring, University of Calabar, Calabar",4.969626,8.331911
+939,POS Location 939,"5665 Gregory Keys Suite 183, University of Calabar, Calabar",4.959561,8.342037
+940,POS Location 940,"8365 Dunn Lodge, University of Calabar, Calabar",4.94682,8.353502
+941,POS Location 941,"46675 Teresa Turnpike Suite 731, University of Calabar, Calabar",4.963035,8.335257
+942,POS Location 942,"037 Tony Underpass Suite 067, University of Calabar, Calabar",4.963701,8.342698
+943,POS Location 943,"58780 Rachel Court, University of Calabar, Calabar",4.969425,8.336921
+944,POS Location 944,"97780 Shane Flat, University of Calabar, Calabar",4.956543,8.348222
+945,POS Location 945,"38374 Price Alley Suite 109, University of Calabar, Calabar",4.972599,8.331798
+946,POS Location 946,"5565 Jennifer Expressway Apt. 698, University of Calabar, Calabar",4.968284,8.332336
+947,POS Location 947,"3717 Steven Lodge Suite 663, University of Calabar, Calabar",4.970994,8.328663
+948,POS Location 948,"86645 Leonard Village, University of Calabar, Calabar",4.957876,8.339577
+949,POS Location 949,"016 Kennedy Drive, University of Calabar, Calabar",4.959057,8.341286
+950,POS Location 950,"2083 Todd Key, University of Calabar, Calabar",4.955473,8.338772
+951,POS Location 951,"51692 Joseph Greens Apt. 480, University of Calabar, Calabar",4.94504,8.352545
+952,POS Location 952,"14814 Davis Cape, University of Calabar, Calabar",4.950825,8.340913
+953,POS Location 953,"962 Michael Land, University of Calabar, Calabar",4.972449,8.326699
+954,POS Location 954,"488 Espinoza Canyon, University of Calabar, Calabar",4.946127,8.326615
+955,POS Location 955,"073 Troy Overpass, University of Calabar, Calabar",4.951954,8.341914
+956,POS Location 956,"275 Dwayne Rapids Suite 249, University of Calabar, Calabar",4.944757,8.352509
+957,POS Location 957,"7917 Perez Camp, University of Calabar, Calabar",4.966409,8.341699
+958,POS Location 958,"1285 Diana View Suite 601, University of Calabar, Calabar",4.96013,8.333247
+959,POS Location 959,"28680 Hunter Trafficway Suite 669, University of Calabar, Calabar",4.946113,8.350102
+960,POS Location 960,"4690 Villarreal Hill Apt. 175, University of Calabar, Calabar",4.966031,8.351604
+961,POS Location 961,"022 Sheryl Burg Apt. 126, University of Calabar, Calabar",4.955864,8.351671
+962,POS Location 962,"2147 Hodges Pine, University of Calabar, Calabar",4.970276,8.336217
+963,POS Location 963,"2870 Stevenson Pine Suite 976, University of Calabar, Calabar",4.962031,8.341299
+964,POS Location 964,"65733 Long Cliff, University of Calabar, Calabar",4.96332,8.325375
+965,POS Location 965,"1399 Hale Crossing, University of Calabar, Calabar",4.951926,8.331759
+966,POS Location 966,"34963 Blackwell Isle, University of Calabar, Calabar",4.952027,8.330635
+967,POS Location 967,"42448 Walker Forks Apt. 719, University of Calabar, Calabar",4.964061,8.347064
+968,POS Location 968,"57729 David Vista, University of Calabar, Calabar",4.944297,8.350216
+969,POS Location 969,"64382 Howard Ways, University of Calabar, Calabar",4.965214,8.345283
+970,POS Location 970,"0133 Shawn Summit, University of Calabar, Calabar",4.967597,8.327834
+971,POS Location 971,"788 Davis Point Apt. 798, University of Calabar, Calabar",4.970855,8.326751
+972,POS Location 972,"99750 Amy Glen, University of Calabar, Calabar",4.948162,8.326194
+973,POS Location 973,"30396 Cole Valley Apt. 306, University of Calabar, Calabar",4.972355,8.345448
+974,POS Location 974,"3924 Lisa Square Apt. 569, University of Calabar, Calabar",4.95528,8.338912
+975,POS Location 975,"4573 Jerry Squares Apt. 684, University of Calabar, Calabar",4.954164,8.339528
+976,POS Location 976,"753 Troy Roads Suite 670, University of Calabar, Calabar",4.966928,8.34429
+977,POS Location 977,"7968 Marissa Flats Suite 163, University of Calabar, Calabar",4.953718,8.326992
+978,POS Location 978,"3562 Rodriguez Corners, University of Calabar, Calabar",4.94469,8.329177
+979,POS Location 979,"291 Bass Shore Apt. 994, University of Calabar, Calabar",4.963173,8.339847
+980,POS Location 980,"8164 Sheena Viaduct Suite 690, University of Calabar, Calabar",4.967005,8.352445
+981,POS Location 981,"70012 Brown Inlet Apt. 786, University of Calabar, Calabar",4.954491,8.330451
+982,POS Location 982,"071 Jasmine Expressway Apt. 169, University of Calabar, Calabar",4.964741,8.339024
+983,POS Location 983,"0563 Sanchez Ridges, University of Calabar, Calabar",4.97022,8.332601
+984,POS Location 984,"372 Berger Passage Apt. 874, University of Calabar, Calabar",4.96612,8.327442
+985,POS Location 985,"83385 Rodriguez Fords, University of Calabar, Calabar",4.962828,8.328274
+986,POS Location 986,"7468 Michael Junction, University of Calabar, Calabar",4.955021,8.326471
+987,POS Location 987,"468 Samantha Views Apt. 035, University of Calabar, Calabar",4.966753,8.348936
+988,POS Location 988,"719 Hurley Prairie, University of Calabar, Calabar",4.959735,8.340193
+989,POS Location 989,"3625 Cynthia Manors Suite 218, University of Calabar, Calabar",4.964946,8.333555
+990,POS Location 990,"91255 Fischer Ways, University of Calabar, Calabar",4.950688,8.353877
+991,POS Location 991,"85230 Charles Locks Suite 113, University of Calabar, Calabar",4.957909,8.339161
+992,POS Location 992,"7592 Andrea Passage, University of Calabar, Calabar",4.954981,8.339349
+993,POS Location 993,"4706 Kennedy Tunnel Apt. 072, University of Calabar, Calabar",4.950936,8.343681
+994,POS Location 994,"817 Roth Stravenue, University of Calabar, Calabar",4.970964,8.346894
+995,POS Location 995,"3418 Kennedy Circle Suite 994, University of Calabar, Calabar",4.954547,8.329396
+996,POS Location 996,"78100 Anthony Cliffs, University of Calabar, Calabar",4.970488,8.350753
+997,POS Location 997,"364 Emily Grove Suite 323, University of Calabar, Calabar",4.94463,8.34929
+998,POS Location 998,"95999 Todd Shoals, University of Calabar, Calabar",4.969703,8.350362
+999,POS Location 999,"97279 Hernandez Shores, University of Calabar, Calabar",4.970071,8.337532
+1000,POS Location 1000,"68900 John Flat, University of Calabar, Calabar",4.944269,8.334022
+1001,POS Location 1001,"1150 Barbara Burgs, University of Calabar, Calabar",4.963136,8.338884
+1002,POS Location 1002,"9435 Kevin Brooks Suite 989, University of Calabar, Calabar",4.953917,8.351574
+1003,POS Location 1003,"950 Timothy Squares Suite 903, University of Calabar, Calabar",4.950939,8.353127
+1004,POS Location 1004,"389 Julie Roads Apt. 206, University of Calabar, Calabar",4.962673,8.325322
+1005,POS Location 1005,"3618 Nicholas Streets Apt. 104, University of Calabar, Calabar",4.969781,8.334671
+1006,POS Location 1006,"558 Kelly Unions, University of Calabar, Calabar",4.956372,8.326117
+1007,POS Location 1007,"7440 Brandi Locks, University of Calabar, Calabar",4.954519,8.34092
+1008,POS Location 1008,"2466 Amanda Dale Apt. 067, University of Calabar, Calabar",4.971839,8.338284
+1009,POS Location 1009,"330 Marvin Bridge, University of Calabar, Calabar",4.957295,8.334087
+1010,POS Location 1010,"659 Cox Centers Apt. 264, University of Calabar, Calabar",4.96147,8.343195
+1011,POS Location 1011,"6297 Monica Cliffs Suite 660, University of Calabar, Calabar",4.952789,8.328273
+1012,POS Location 1012,"74570 Megan Crossing Suite 721, University of Calabar, Calabar",4.961969,8.327686
+1013,POS Location 1013,"091 Mcguire Mount, University of Calabar, Calabar",4.946033,8.340415
+1014,POS Location 1014,"6108 Tiffany Street, University of Calabar, Calabar",4.945334,8.336566
+1015,POS Location 1015,"9931 Moore Camp, University of Calabar, Calabar",4.946926,8.341136
+1016,POS Location 1016,"23747 Thomas Brooks Suite 029, University of Calabar, Calabar",4.960034,8.328276
+1017,POS Location 1017,"41695 Young Junction Suite 574, University of Calabar, Calabar",4.964445,8.342739
+1018,POS Location 1018,"6217 Kline Harbor Apt. 871, University of Calabar, Calabar",4.967124,8.338406
+1019,POS Location 1019,"03595 Angela Station Suite 104, University of Calabar, Calabar",4.950868,8.352509
+1020,POS Location 1020,"2154 Robertson Coves, University of Calabar, Calabar",4.958994,8.350919
+1021,POS Location 1021,"7923 Stevens Ranch Suite 066, University of Calabar, Calabar",4.971424,8.346318
+1022,POS Location 1022,"0644 Randy Walk, University of Calabar, Calabar",4.962877,8.352089
+1023,POS Location 1023,"673 Hicks Path Apt. 687, University of Calabar, Calabar",4.953552,8.347085
+1024,POS Location 1024,"40166 Bradley Mills, University of Calabar, Calabar",4.950325,8.335461
+1025,POS Location 1025,"8697 Davis Square, University of Calabar, Calabar",4.969684,8.334723
+1026,POS Location 1026,"15498 Allen Alley Apt. 705, University of Calabar, Calabar",4.954486,8.349223
+1027,POS Location 1027,"52174 Gibson Harbor, University of Calabar, Calabar",4.947507,8.345129
+1028,POS Location 1028,"666 Donovan Rapids Suite 600, University of Calabar, Calabar",4.971778,8.33051
+1029,POS Location 1029,"9254 Mary Forks, University of Calabar, Calabar",4.944404,8.325227
+1030,POS Location 1030,"4337 Harrington Trail Suite 492, University of Calabar, Calabar",4.964041,8.329158
+1031,POS Location 1031,"922 Ryan Canyon, University of Calabar, Calabar",4.945835,8.338315
+1032,POS Location 1032,"4434 Alexandra Green, University of Calabar, Calabar",4.948802,8.331506
+1033,POS Location 1033,"54611 David Light Apt. 408, University of Calabar, Calabar",4.962806,8.347038
+1034,POS Location 1034,"9957 Stephanie Glen, University of Calabar, Calabar",4.960233,8.342102
+1035,POS Location 1035,"3136 Shelly Passage, University of Calabar, Calabar",4.953467,8.330397
+1036,POS Location 1036,"7378 Jeffery Roads, University of Calabar, Calabar",4.947126,8.349528
+1037,POS Location 1037,"820 Johnson Roads, University of Calabar, Calabar",4.950253,8.333897
+1038,POS Location 1038,"365 Bradley Mills, University of Calabar, Calabar",4.965535,8.329445
+1039,POS Location 1039,"3464 Robert Branch, University of Calabar, Calabar",4.956274,8.326346
+1040,POS Location 1040,"5975 Karen Fords, University of Calabar, Calabar",4.964397,8.333556
+1041,POS Location 1041,"360 Morgan Lake, University of Calabar, Calabar",4.965646,8.35045
+1042,POS Location 1042,"759 Kelley Place, University of Calabar, Calabar",4.96124,8.335939
+1043,POS Location 1043,"334 Marsh Mountain Apt. 089, University of Calabar, Calabar",4.947311,8.325027
+1044,POS Location 1044,"556 Kim Islands Suite 011, University of Calabar, Calabar",4.950061,8.340144
+1045,POS Location 1045,"793 Hill Rapids, University of Calabar, Calabar",4.967647,8.330201
+1046,POS Location 1046,"157 Joseph Vista, University of Calabar, Calabar",4.955328,8.3387
+1047,POS Location 1047,"52960 Daniel Lodge, University of Calabar, Calabar",4.967016,8.354227
+1048,POS Location 1048,"66598 Castro Flat Suite 299, University of Calabar, Calabar",4.953244,8.349491
+1049,POS Location 1049,"664 Karen Fort, University of Calabar, Calabar",4.953226,8.345946
+1050,POS Location 1050,"9547 Kayla Locks, University of Calabar, Calabar",4.953888,8.353777
+1051,POS Location 1051,"593 Robert Overpass Suite 201, University of Calabar, Calabar",4.970329,8.334
+1052,POS Location 1052,"7577 Christopher Union, University of Calabar, Calabar",4.96765,8.347305
+1053,POS Location 1053,"31330 Randy Islands Apt. 700, University of Calabar, Calabar",4.955048,8.33162
+1054,POS Location 1054,"5114 Rodriguez Vista, University of Calabar, Calabar",4.972163,8.342283
+1055,POS Location 1055,"988 Mendoza Inlet Suite 858, University of Calabar, Calabar",4.948668,8.347113
+1056,POS Location 1056,"3419 Marisa Tunnel Suite 861, University of Calabar, Calabar",4.972123,8.325243
+1057,POS Location 1057,"259 Williams Ville Apt. 040, University of Calabar, Calabar",4.954412,8.343939
+1058,POS Location 1058,"792 Lopez Hill, University of Calabar, Calabar",4.965054,8.336214
+1059,POS Location 1059,"2008 Nicholas Streets, University of Calabar, Calabar",4.969986,8.348187
+1060,POS Location 1060,"98439 Wilson Circles Apt. 526, University of Calabar, Calabar",4.949745,8.328209
+1061,POS Location 1061,"803 Allen Port Suite 463, University of Calabar, Calabar",4.956801,8.339964
+1062,POS Location 1062,"822 Richard Creek, University of Calabar, Calabar",4.968249,8.330269
+1063,POS Location 1063,"7847 Baker Landing Apt. 871, University of Calabar, Calabar",4.953917,8.353916
+1064,POS Location 1064,"49944 Randy Shores Suite 116, University of Calabar, Calabar",4.95255,8.327065
+1065,POS Location 1065,"6102 Graham Lock Apt. 181, University of Calabar, Calabar",4.94423,8.336075
+1066,POS Location 1066,"87297 Timothy Streets Suite 713, University of Calabar, Calabar",4.965479,8.343184
+1067,POS Location 1067,"32612 Jennifer Prairie Apt. 469, University of Calabar, Calabar",4.951094,8.343877
+1068,POS Location 1068,"24985 Tiffany Bypass Apt. 652, University of Calabar, Calabar",4.957462,8.348092
+1069,POS Location 1069,"509 Johnson Knolls Apt. 095, University of Calabar, Calabar",4.948038,8.326263
+1070,POS Location 1070,"81315 Gonzalez Cliffs, University of Calabar, Calabar",4.971378,8.352245
+1071,POS Location 1071,"26869 Lee Manors, University of Calabar, Calabar",4.956072,8.336561
+1072,POS Location 1072,"479 Adam Mount, University of Calabar, Calabar",4.966774,8.327155
+1073,POS Location 1073,"08643 Johnson Common, University of Calabar, Calabar",4.962631,8.339912
+1074,POS Location 1074,"562 Harris Parkways Apt. 943, University of Calabar, Calabar",4.968859,8.351138
+1075,POS Location 1075,"4839 Rodriguez Shoal, University of Calabar, Calabar",4.950013,8.335351
+1076,POS Location 1076,"17195 Wells Knolls Suite 695, University of Calabar, Calabar",4.952562,8.331119
+1077,POS Location 1077,"84046 Edward Knoll, University of Calabar, Calabar",4.946368,8.328881
+1078,POS Location 1078,"5424 Angela Junctions, University of Calabar, Calabar",4.956366,8.349816
+1079,POS Location 1079,"607 John Port Apt. 939, University of Calabar, Calabar",4.96217,8.325765
+1080,POS Location 1080,"36601 Hayes Extension Apt. 068, University of Calabar, Calabar",4.956142,8.330232
+1081,POS Location 1081,"58862 George Path Suite 653, University of Calabar, Calabar",4.964235,8.347091
+1082,POS Location 1082,"72059 Megan Valleys Suite 223, University of Calabar, Calabar",4.950469,8.331546
+1083,POS Location 1083,"0689 Miranda Court, University of Calabar, Calabar",4.959784,8.339503
+1084,POS Location 1084,"703 Alisha Ville Apt. 218, University of Calabar, Calabar",4.969169,8.325885
+1085,POS Location 1085,"71159 Linda Road Apt. 957, University of Calabar, Calabar",4.958349,8.345914
+1086,POS Location 1086,"079 Parker Trace Suite 414, University of Calabar, Calabar",4.943843,8.349231
+1087,POS Location 1087,"9681 Shaw Mountain, University of Calabar, Calabar",4.95368,8.334321
+1088,POS Location 1088,"7175 Ronald Fork, University of Calabar, Calabar",4.965321,8.353495
+1089,POS Location 1089,"59642 Barbara Shoal, University of Calabar, Calabar",4.967771,8.333015
+1090,POS Location 1090,"17248 Aaron Knoll Suite 269, University of Calabar, Calabar",4.97066,8.32879
+1091,POS Location 1091,"19970 Tasha Passage Suite 920, University of Calabar, Calabar",4.947211,8.328793
+1092,POS Location 1092,"2222 Charles Ports Suite 353, University of Calabar, Calabar",4.9652,8.344672
+1093,POS Location 1093,"933 Ramirez Islands, University of Calabar, Calabar",4.967736,8.328434
+1094,POS Location 1094,"977 Frey Circle, University of Calabar, Calabar",4.966786,8.327389
+1095,POS Location 1095,"110 Guerrero Extension Apt. 104, University of Calabar, Calabar",4.9528,8.331882
+1096,POS Location 1096,"7438 Steven Villages, University of Calabar, Calabar",4.943534,8.327385
+1097,POS Location 1097,"749 Anna Villages, University of Calabar, Calabar",4.953695,8.353643
+1098,POS Location 1098,"237 Wendy Hill Apt. 274, University of Calabar, Calabar",4.950907,8.342696
+1099,POS Location 1099,"952 Morales Rapid Apt. 352, University of Calabar, Calabar",4.943053,8.351157
+1100,POS Location 1100,"022 Brown Mews Suite 335, University of Calabar, Calabar",4.971845,8.352533
+1101,POS Location 1101,"1540 Obrien Street Suite 990, University of Calabar, Calabar",4.965898,8.333013
+1102,POS Location 1102,"38466 Catherine Grove, University of Calabar, Calabar",4.958632,8.349135
+1103,POS Location 1103,"29404 Medina Isle, University of Calabar, Calabar",4.964799,8.341159
+1104,POS Location 1104,"98272 Jordan Squares, University of Calabar, Calabar",4.944858,8.341317
+1105,POS Location 1105,"5373 Ashley Pike, University of Calabar, Calabar",4.959835,8.326357
+1106,POS Location 1106,"62913 Woods Camp, University of Calabar, Calabar",4.94715,8.353644
+1107,POS Location 1107,"72778 Hendricks Bridge, University of Calabar, Calabar",4.955095,8.329431
+1108,POS Location 1108,"16684 Debra Turnpike Apt. 113, University of Calabar, Calabar",4.972413,8.327424
+1109,POS Location 1109,"9023 Matthew Rest, University of Calabar, Calabar",4.960137,8.340466
+1110,POS Location 1110,"647 Smith Court Suite 949, University of Calabar, Calabar",4.944183,8.335723
+1111,POS Location 1111,"07494 Laura Meadow Suite 649, University of Calabar, Calabar",4.962593,8.330562
+1112,POS Location 1112,"74015 Pena Bypass, University of Calabar, Calabar",4.94314,8.337955
+1113,POS Location 1113,"449 Flynn Island Suite 809, University of Calabar, Calabar",4.948674,8.342349
+1114,POS Location 1114,"1882 Brian Harbors Apt. 591, University of Calabar, Calabar",4.953442,8.328323
+1115,POS Location 1115,"87642 Sanchez Inlet Suite 139, University of Calabar, Calabar",4.970324,8.346697
+1116,POS Location 1116,"4615 Rivera Dale, University of Calabar, Calabar",4.949654,8.332589
+1117,POS Location 1117,"837 Richard Lock Suite 165, University of Calabar, Calabar",4.948887,8.342603
+1118,POS Location 1118,"13537 Richardson Roads Apt. 840, University of Calabar, Calabar",4.955462,8.335378
+1119,POS Location 1119,"500 William Fords, University of Calabar, Calabar",4.966889,8.332115
+1120,POS Location 1120,"568 Arthur Turnpike Apt. 821, University of Calabar, Calabar",4.970294,8.326629
+1121,POS Location 1121,"5412 Mark Drives Apt. 543, University of Calabar, Calabar",4.961103,8.330072
+1122,POS Location 1122,"56970 Seth Mountains Apt. 648, University of Calabar, Calabar",4.94704,8.349331
+1123,POS Location 1123,"739 Robert Spring, University of Calabar, Calabar",4.950329,8.337194
+1124,POS Location 1124,"3895 Curtis Islands Suite 213, University of Calabar, Calabar",4.96054,8.326265
+1125,POS Location 1125,"66079 Elizabeth Circle, University of Calabar, Calabar",4.952404,8.328548
+1126,POS Location 1126,"9773 Riley Spur, University of Calabar, Calabar",4.953895,8.341934
+1127,POS Location 1127,"38300 Gregory Springs, University of Calabar, Calabar",4.964628,8.34366
+1128,POS Location 1128,"5493 Wright Manors Apt. 716, University of Calabar, Calabar",4.9709,8.341952
+1129,POS Location 1129,"7428 Smith Plains Apt. 837, University of Calabar, Calabar",4.965222,8.3488
+1130,POS Location 1130,"23771 Melendez Spring, University of Calabar, Calabar",4.963316,8.345342
+1131,POS Location 1131,"77572 Jose Canyon, University of Calabar, Calabar",4.954208,8.343523
+1132,POS Location 1132,"233 Brenda Road Apt. 203, University of Calabar, Calabar",4.943335,8.354459
+1133,POS Location 1133,"306 Martinez Dam, University of Calabar, Calabar",4.965965,8.330415
+1134,POS Location 1134,"75362 Adam Union Suite 176, University of Calabar, Calabar",4.961314,8.330782
+1135,POS Location 1135,"06250 Contreras Loaf, University of Calabar, Calabar",4.952724,8.331612
+1136,POS Location 1136,"67363 Ramos Orchard Suite 246, University of Calabar, Calabar",4.970264,8.344348
+1137,POS Location 1137,"852 Hanson Point, University of Calabar, Calabar",4.954596,8.341316
+1138,POS Location 1138,"14943 Lisa Terrace, University of Calabar, Calabar",4.966502,8.326549
+1139,POS Location 1139,"02009 Larry Junctions Apt. 428, University of Calabar, Calabar",4.965492,8.335238
+1140,POS Location 1140,"405 Ward Island, University of Calabar, Calabar",4.949844,8.339714
+1141,POS Location 1141,"36363 Fox Alley Suite 968, University of Calabar, Calabar",4.966738,8.348304
+1142,POS Location 1142,"9048 Kenneth Via Apt. 580, University of Calabar, Calabar",4.966632,8.338847
+1143,POS Location 1143,"858 Kristi Court Apt. 206, University of Calabar, Calabar",4.962477,8.336035
+1144,POS Location 1144,"77648 Karen Skyway, University of Calabar, Calabar",4.966664,8.340983
+1145,POS Location 1145,"658 Robert Stream, University of Calabar, Calabar",4.971351,8.344028
